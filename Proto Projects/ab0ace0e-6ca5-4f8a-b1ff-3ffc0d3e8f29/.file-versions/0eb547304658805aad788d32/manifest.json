@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "fileName": "index.html",
+  "currentVersionId": "143f9519-fdd9-4011-a605-b4dd98dfddd0",
+  "entries": [
+    {
+      "id": "143f9519-fdd9-4011-a605-b4dd98dfddd0",
+      "fileName": "index.html",
+      "version": 1,
+      "label": "Version 1",
+      "createdAt": 1797176182587,
+      "source": "manual",
+      "prompt": null,
+      "size": 2585,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0001-143f9519-fdd9-4011-a605-b4dd98dfddd0.html",
+      "contentDigest": "f9bf12606277e9bbce6df9eab1a36d8b5c7a232e9f31c9b95191d14666b0fd2e",
+      "promptSource": "manual"
+    }
+  ]
+}

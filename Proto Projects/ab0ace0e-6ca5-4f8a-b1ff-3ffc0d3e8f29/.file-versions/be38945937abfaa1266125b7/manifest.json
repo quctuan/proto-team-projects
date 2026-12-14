@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "fileName": "trail.html",
+  "currentVersionId": "7681db41-dafa-4c84-98bd-58c44c2b8322",
+  "entries": [
+    {
+      "id": "7681db41-dafa-4c84-98bd-58c44c2b8322",
+      "fileName": "trail.html",
+      "version": 1,
+      "label": "Version 1",
+      "createdAt": 1797176182607,
+      "source": "manual",
+      "prompt": null,
+      "size": 2532,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0001-7681db41-dafa-4c84-98bd-58c44c2b8322.html",
+      "contentDigest": "12df7bbf3a489d9a337598ab4c7ba98f5f3976817c5b082cbd3ad54873545026",
+      "promptSource": "manual"
+    }
+  ]
+}

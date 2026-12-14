@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "ab0ace0e-6ca5-4f8a-b1ff-3ffc0d3e8f29",
+  "name": "Atlas Field Guide",
+  "createdAt": 1797176182519,
+  "updatedAt": 1797238787056,
+  "skillId": null,
+  "designSystemId": null,
+  "trashedAt": null,
+  "metadata": {
+    "kind": "prototype",
+    "uiQualityPresetEnabled": true,
+    "entryFile": "index.html"
+  }
+}
