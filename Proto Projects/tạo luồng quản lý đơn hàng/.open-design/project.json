@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "a5ecfbb9-4f8a-4571-ae9c-2c52b8159ef9",
+  "name": "tạo luồng quản lý đơn hàng",
+  "createdAt": 1797261345990,
+  "updatedAt": 1797266675068,
+  "skillId": null,
+  "designSystemId": "user:my-vnpt",
+  "trashedAt": null,
+  "metadata": {
+    "kind": "prototype",
+    "entryFile": "src/App.tsx",
+    "nameSource": "generated",
+    "uiQualityPresetEnabled": true
+  }
+}

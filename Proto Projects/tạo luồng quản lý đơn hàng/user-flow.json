@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "spec": "## Luồng quản lý đơn hàng\n1. Danh sách đơn hàng\n2. Tạo đơn hàng mới\n3. Chi tiết đơn hàng\n4. Điều phối & Giao hàng\n5. Xử lý hoàn trả",
+  "steps": [
+    {
+      "id": "orders-list",
+      "label": "Danh sách đơn hàng",
+      "hint": "Lọc trạng thái, tìm kiếm, xác nhận hàng loạt",
+      "kind": "screen",
+      "screenId": "src/App.tsx",
+      "candidates": [
+        "src/App.tsx"
+      ],
+      "position": {
+        "x": -106.50000000000001,
+        "y": -29
+      }
+    },
+    {
+      "id": "create-order",
+      "label": "Tạo đơn hàng mới",
+      "hint": "Nhập khách hàng, chọn sản phẩm và thanh toán",
+      "kind": "screen",
+      "screenId": "src/App.tsx",
+      "candidates": [
+        "src/App.tsx"
+      ],
+      "position": {
+        "x": 344.14533475050985,
+        "y": -272.79934112780404
+      }
+    },
+    {
+      "id": "order-detail",
+      "label": "Chi tiết đơn hàng",
+      "hint": "Xem sản phẩm, lịch sử và xử lý trạng thái đơn",
+      "kind": "screen",
+      "screenId": "src/App.tsx",
+      "candidates": [
+        "src/App.tsx"
+      ],
+      "position": {
+        "x": 314.0181031746122,
+        "y": 65.04525793653055
+      }
+    },
+    {
+      "id": "shipping-dispatch",
+      "label": "Điều phối & Giao hàng",
+      "hint": "Chọn đơn vị vận chuyển, tạo mã vận đơn",
+      "kind": "screen",
+      "screenId": "src/App.tsx",
+      "candidates": [
+        "src/App.tsx"
+      ],
+      "position": {
+        "x": 925.0597853086234,
+        "y": -123.92405546896674
+      }
+    },
+    {
+      "id": "return-refund",
+      "label": "Xử lý hoàn trả",
+      "hint": "Chọn lý do hoàn trả và phương thức hoàn tiền",
+      "kind": "screen",
+      "screenId": "src/App.tsx",
+      "candidates": [
+        "src/App.tsx"
+      ],
+      "position": {
+        "x": 635.1345351365916,
+        "y": 485.46387570414953
+      }
+    }
+  ],
+  "branches": [
+    {
+      "id": "b-list-to-create",
+      "source": "orders-list",
+      "target": "create-order",
+      "label": "Tạo đơn mới"
+    },
+    {
+      "id": "b-list-to-detail",
+      "source": "orders-list",
+      "target": "order-detail",
+      "label": "Xem chi tiết đơn"
+    },
+    {
+      "id": "b-create-to-detail",
+      "source": "create-order",
+      "target": "order-detail",
+      "label": "Lưu đơn hàng"
+    },
+    {
+      "id": "b-detail-to-shipping",
+      "source": "order-detail",
+      "target": "shipping-dispatch",
+      "label": "Tạo vận đơn & Giao hàng"
+    },
+    {
+      "id": "b-shipping-to-detail",
+      "source": "shipping-dispatch",
+      "target": "order-detail",
+      "label": "Bàn giao vận chuyển"
+    },
+    {
+      "id": "b-detail-to-return",
+      "source": "order-detail",
+      "target": "return-refund",
+      "label": "Yêu cầu hoàn trả"
+    },
+    {
+      "id": "b-return-to-detail",
+      "source": "return-refund",
+      "target": "order-detail",
+      "label": "Xác nhận hoàn trả"
+    }
+  ],
+  "removedBranches": [],
+  "viewport": {
+    "x": 344.4304097582849,
+    "y": 236.74721154764552,
+    "zoom": 0.7055696214320618
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "projectId": "a5ecfbb9-4f8a-4571-ae9c-2c52b8159ef9",
+  "updatedAt": 1797261345999,
+  "conversations": [
+    {
+      "id": "f9770b42-4654-4df8-8ed4-bb956a64f048",
+      "title": null,
+      "sessionMode": "design",
+      "createdAt": 1797261345990,
+      "updatedAt": 1797261345990,
+      "messages": []
+    }
+  ]
+}
