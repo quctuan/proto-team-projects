@@ -1,0 +1,11 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Proto in-flight temp writes (committed snapshots themselves are kept)
+.open-design/*.tmp
+.open-design/*.tmp-*
+
+# Local scratch inside project folders
+*.swp
+*~
