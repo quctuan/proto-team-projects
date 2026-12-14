@@ -24,10 +24,10 @@ proto-team-projects/
    git clone https://github.com/quctuan/proto-team-projects.git ~/proto-team-projects
    ```
 
-2. Mở Proto → trang **Projects** → bấm **Add folder…** → chọn thư mục `Proto Projects` trong repo vừa clone.
-3. (Tuỳ chọn) Vào **Settings → Project locations** và bấm **Make default** cho thư mục trên, để project mới từ nay được tạo thẳng trong repo.
+2. Mở Proto lần đầu → chọn **Local AI** → bấm **Choose folder…** (ngay phía trên danh sách Agent) → chọn thư mục `Proto Projects` trong repo vừa clone.
+3. Chọn Agent local của bạn → bấm **Continue** → vào app.
 
-Từ bước này, mọi project trong thư viện dùng chung sẽ tự hiện ra trong Proto sau khi quét, gồm cả lịch sử chat.
+Thư mục được chọn tự động trở thành nơi lưu project mặc định, và toàn bộ project của team hiện ra ngay (gồm cả lịch sử chat). Xong — không cần vào Settings thêm bước nào. Muốn đổi thư mục sau này thì vào **Settings → Project locations**.
 
 ### Đồng bộ hằng ngày
 
@@ -55,4 +55,4 @@ Từ bước này, mọi project trong thư viện dùng chung sẽ tự hiện 
 
 ## Chuyển máy mới
 
-Clone repo này về máy mới, Add folder thư mục `Proto Projects` trong Proto là thấy lại toàn bộ project của team, không cần export/import thủ công.
+Clone repo này về máy mới rồi mở Proto, chọn thư mục `Proto Projects` như bước “Lần đầu” ở trên là thấy lại toàn bộ project của team, không cần export/import thủ công.
