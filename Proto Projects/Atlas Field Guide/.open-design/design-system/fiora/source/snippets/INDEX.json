@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "snippets": [
+    {
+      "path": "source/snippets/actionbutton.tsx",
+      "role": "button",
+      "language": "tsx",
+      "sourcePath": "src/components/common/ActionButton.tsx",
+      "bytes": 1411,
+      "reason": "Representative Button component detected by filename."
+    },
+    {
+      "path": "source/snippets/canvastoolbar.tsx",
+      "role": "canvastoolbar",
+      "language": "tsx",
+      "sourcePath": "src/components/common/CanvasToolbar.tsx",
+      "bytes": 3607,
+      "reason": "Representative CanvasToolbar component detected by filename."
+    },
+    {
+      "path": "source/snippets/cardskeleton.tsx",
+      "role": "card",
+      "language": "tsx",
+      "sourcePath": "src/components/common/CardSkeleton.tsx",
+      "bytes": 1135,
+      "reason": "Representative Card component detected by filename."
+    },
+    {
+      "path": "source/snippets/checkboxinput.tsx",
+      "role": "input",
+      "language": "tsx",
+      "sourcePath": "src/components/common/CheckboxInput.tsx",
+      "bytes": 599,
+      "reason": "Representative Input component detected by filename."
+    },
+    {
+      "path": "source/snippets/customscrollbar.tsx",
+      "role": "customscrollbar",
+      "language": "tsx",
+      "sourcePath": "src/components/common/CustomScrollbar.tsx",
+      "bytes": 2782,
+      "reason": "Representative CustomScrollbar component detected by filename."
+    },
+    {
+      "path": "source/snippets/divider.tsx",
+      "role": "divider",
+      "language": "tsx",
+      "sourcePath": "src/components/common/Divider.tsx",
+      "bytes": 413,
+      "reason": "Representative Divider component detected by filename."
+    },
+    {
+      "path": "source/snippets/editabletitle.tsx",
+      "role": "table",
+      "language": "tsx",
+      "sourcePath": "src/components/common/EditableTitle.tsx",
+      "bytes": 1970,
+      "reason": "Representative Table component detected by filename."
+    },
+    {
+      "path": "source/snippets/emptystate.tsx",
+      "role": "emptystate",
+      "language": "tsx",
+      "sourcePath": "src/components/common/EmptyState.tsx",
+      "bytes": 755,
+      "reason": "Representative EmptyState component detected by filename."
+    },
+    {
+      "path": "source/snippets/filterdropdown.tsx",
+      "role": "dropdown",
+      "language": "tsx",
+      "sourcePath": "src/components/common/FilterDropdown.tsx",
+      "bytes": 3226,
+      "reason": "Representative Dropdown component detected by filename."
+    },
+    {
+      "path": "source/snippets/fullscreenloader.tsx",
+      "role": "fullscreenloader",
+      "language": "tsx",
+      "sourcePath": "src/components/common/FullscreenLoader.tsx",
+      "bytes": 837,
+      "reason": "Representative FullscreenLoader component detected by filename."
+    }
+  ]
+}

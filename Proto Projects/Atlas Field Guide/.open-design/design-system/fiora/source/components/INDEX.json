@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "components": [
+    {
+      "name": "Button",
+      "slug": "button",
+      "path": "source/components/button.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "ActionButton"
+      ],
+      "sourcePaths": [
+        "src/components/common/ActionButton.tsx"
+      ]
+    },
+    {
+      "name": "IconButton",
+      "slug": "iconbutton",
+      "path": "source/components/iconbutton.tsx",
+      "variantCount": 1,
+      "componentNames": [],
+      "sourcePaths": [
+        "src/components/common/IconButton.tsx"
+      ]
+    },
+    {
+      "name": "Input",
+      "slug": "input",
+      "path": "source/components/input.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "CheckboxInput"
+      ],
+      "sourcePaths": [
+        "src/components/common/CheckboxInput.tsx"
+      ]
+    },
+    {
+      "name": "LabeledNumberInput",
+      "slug": "labelednumberinput",
+      "path": "source/components/labelednumberinput.tsx",
+      "variantCount": 1,
+      "componentNames": [],
+      "sourcePaths": [
+        "src/components/common/LabeledNumberInput.tsx"
+      ]
+    },
+    {
+      "name": "LabeledTextInput",
+      "slug": "labeledtextinput",
+      "path": "source/components/labeledtextinput.tsx",
+      "variantCount": 1,
+      "componentNames": [],
+      "sourcePaths": [
+        "src/components/common/LabeledTextInput.tsx"
+      ]
+    },
+    {
+      "name": "Table",
+      "slug": "table",
+      "path": "source/components/table.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "EditableTitle"
+      ],
+      "sourcePaths": [
+        "src/components/common/EditableTitle.tsx"
+      ]
+    },
+    {
+      "name": "Tabs",
+      "slug": "tabs",
+      "path": "source/components/tabs.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "PillTabs"
+      ],
+      "sourcePaths": [
+        "src/components/common/PillTabs.tsx"
+      ]
+    },
+    {
+      "name": "Card",
+      "slug": "card",
+      "path": "source/components/card.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "CardSkeleton"
+      ],
+      "sourcePaths": [
+        "src/components/common/CardSkeleton.tsx"
+      ]
+    },
+    {
+      "name": "OptionCard",
+      "slug": "optioncard",
+      "path": "source/components/optioncard.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "OptionCard"
+      ],
+      "sourcePaths": [
+        "src/components/common/OptionCard.tsx"
+      ]
+    },
+    {
+      "name": "Modal",
+      "slug": "modal",
+      "path": "source/components/modal.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Root",
+        "Title",
+        "Content",
+        "SideMenu",
+        "MenuItemContent",
+        "MenuItemTopAction",
+        "ContentContainer"
+      ],
+      "sourcePaths": [
+        "src/components/common/OverlayModal.tsx"
+      ]
+    },
+    {
+      "name": "Divider",
+      "slug": "divider",
+      "path": "source/components/divider.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Divider"
+      ],
+      "sourcePaths": [
+        "src/components/common/Divider.tsx"
+      ]
+    },
+    {
+      "name": "Pagination",
+      "slug": "pagination",
+      "path": "source/components/pagination.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Pagination"
+      ],
+      "sourcePaths": [
+        "src/components/common/Pagination.tsx"
+      ]
+    },
+    {
+      "name": "CanvasToolbar",
+      "slug": "canvastoolbar",
+      "path": "source/components/canvastoolbar.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "CanvasToolbar"
+      ],
+      "sourcePaths": [
+        "src/components/common/CanvasToolbar.tsx"
+      ]
+    },
+    {
+      "name": "CustomScrollbar",
+      "slug": "customscrollbar",
+      "path": "source/components/customscrollbar.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "CustomScrollbar"
+      ],
+      "sourcePaths": [
+        "src/components/common/CustomScrollbar.tsx"
+      ]
+    },
+    {
+      "name": "Dropdown",
+      "slug": "dropdown",
+      "path": "source/components/dropdown.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "FilterDropdown"
+      ],
+      "sourcePaths": [
+        "src/components/common/FilterDropdown.tsx"
+      ]
+    },
+    {
+      "name": "EmptyState",
+      "slug": "emptystate",
+      "path": "source/components/emptystate.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "EmptyState"
+      ],
+      "sourcePaths": [
+        "src/components/common/EmptyState.tsx"
+      ]
+    },
+    {
+      "name": "FullscreenLoader",
+      "slug": "fullscreenloader",
+      "path": "source/components/fullscreenloader.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "FullscreenLoader"
+      ],
+      "sourcePaths": [
+        "src/components/common/FullscreenLoader.tsx"
+      ]
+    },
+    {
+      "name": "GlobalImageFallback",
+      "slug": "globalimagefallback",
+      "path": "source/components/globalimagefallback.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "GlobalImageFallback"
+      ],
+      "sourcePaths": [
+        "src/components/common/GlobalImageFallback.tsx"
+      ]
+    },
+    {
+      "name": "InfiniteScroll",
+      "slug": "infinitescroll",
+      "path": "source/components/infinitescroll.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "InfiniteScroll"
+      ],
+      "sourcePaths": [
+        "src/components/common/InfiniteScroll.tsx"
+      ]
+    },
+    {
+      "name": "KeyboardShortcuts",
+      "slug": "keyboardshortcuts",
+      "path": "source/components/keyboardshortcuts.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "ShortcutKey",
+        "ShortcutItem",
+        "ShortcutColumn",
+        "KeyboardShortcuts"
+      ],
+      "sourcePaths": [
+        "src/components/common/KeyboardShortcuts.tsx"
+      ]
+    },
+    {
+      "name": "LoaderIcon",
+      "slug": "loadericon",
+      "path": "source/components/loadericon.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "LoaderIcon"
+      ],
+      "sourcePaths": [
+        "src/components/common/LoaderIcon.tsx"
+      ]
+    },
+    {
+      "name": "Menu",
+      "slug": "menu",
+      "path": "source/components/menu.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "HelpMenu"
+      ],
+      "sourcePaths": [
+        "src/components/common/HelpMenu.tsx"
+      ]
+    },
+    {
+      "name": "Search",
+      "slug": "search",
+      "path": "source/components/search.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "SearchBar"
+      ],
+      "sourcePaths": [
+        "src/components/common/SearchBar.tsx"
+      ]
+    },
+    {
+      "name": "Slider",
+      "slug": "slider",
+      "path": "source/components/slider.tsx",
+      "variantCount": 1,
+      "componentNames": [],
+      "sourcePaths": [
+        "src/components/common/SliderField.tsx"
+      ]
+    }
+  ]
+}

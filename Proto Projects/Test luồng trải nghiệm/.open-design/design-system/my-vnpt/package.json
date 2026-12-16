@@ -1,0 +1,8 @@
+{
+  "name": "my-vnpt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "open index.html"
+  }
+}

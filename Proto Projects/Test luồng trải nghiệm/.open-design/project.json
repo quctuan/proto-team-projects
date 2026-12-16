@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "a5ecfbb9-4f8a-4571-ae9c-2c52b8159ef9",
+  "name": "Test luồng trải nghiệm",
+  "createdAt": 1797261345990,
+  "updatedAt": 1797384831170,
+  "skillId": null,
+  "designSystemId": "user:my-vnpt",
+  "trashedAt": null,
+  "metadata": {
+    "kind": "prototype",
+    "entryFile": "src/App.tsx",
+    "nameSource": "generated",
+    "uiQualityPresetEnabled": true
+  }
+}

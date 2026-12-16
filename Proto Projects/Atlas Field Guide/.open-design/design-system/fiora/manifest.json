@@ -1,0 +1,506 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "fiora",
+  "name": "Fiora",
+  "category": "Imported",
+  "description": "Extracted from local project MakeIT-POD-fiora-fe-20261215T164347746Z.",
+  "source": {
+    "type": "github",
+    "url": "https://github.com/MakeIT-POD/fiora-fe.git",
+    "commit": "09d8f92eff8ab8f03f11adcb12b88184d33eddc8",
+    "importedAt": "2026-12-15T16:43:47.746Z",
+    "branch": "dev"
+  },
+  "files": {
+    "design": "DESIGN.md",
+    "tokens": "tokens.css",
+    "designTokens": "design-tokens.json",
+    "tailwind": "tailwind-v4.css",
+    "components": "components.html"
+  },
+  "usage": "USAGE.md",
+  "componentsManifest": "components.manifest.json",
+  "importProfile": {
+    "kind": "frontend",
+    "entries": [
+      "src/main.tsx"
+    ],
+    "stories": [],
+    "examples": [
+      {
+        "path": "src/components/layouts/MainLayout.tsx",
+        "structure": [
+          "div className=\"flex h-screen overflow-hidden\"",
+          "  SidebarPC",
+          "  div className=\"h-full min-w-0 grow\"",
+          "    Outlet"
+        ],
+        "states": [],
+        "imports": [
+          "SidebarPC ← @/components/layouts/SidebarPC",
+          "Outlet ← @tanstack/react-router"
+        ]
+      },
+      {
+        "path": "src/components/layouts/MainSectionLayout.tsx",
+        "structure": [
+          "div className=\"flex h-full flex-col\"",
+          "  TopNavigation",
+          "  div className=\"min-h-0 grow\"",
+          "    Outlet"
+        ],
+        "states": [],
+        "imports": [
+          "TopNavigation ← @/components/layouts/TopNavigation",
+          "Outlet ← @tanstack/react-router"
+        ]
+      },
+      {
+        "path": "src/components/layouts/RouteLoading.tsx",
+        "structure": [
+          "main",
+          "  div",
+          "    Text"
+        ],
+        "states": [],
+        "imports": [
+          "Text ← @/components/system/Text/Text"
+        ]
+      },
+      {
+        "path": "src/components/layouts/SidebarPC.tsx",
+        "structure": [
+          "div",
+          "  div className=\"flex flex-col gap-6\"",
+          "    Link",
+          "      div",
+          "        Logo",
+          "      div",
+          "        LogoMini",
+          "    div className=\"relative h-10\"",
+          "      div",
+          "        Button variant=\"fill\" size=\"medium\" className=\"btn-glossy w-full\"",
+          "      div",
+          "        button type=\"button\"",
+          "          Plus",
+          "    nav className=\"flex flex-col gap-2\"",
+          "      MenuItem",
+          "  div",
+          "    button type=\"button\"",
+          "      Moon",
+          "      SunMedium",
+          "    Link",
+          "      Icon",
+          "    button type=\"button\"",
+          "      Icon",
+          "    button type=\"button\"",
+          "      PanelLeftOpen",
+          "      PanelLeftClose"
+        ],
+        "states": [],
+        "imports": [
+          "Link ← @tanstack/react-router",
+          "Button ← @/components/system/Button/Button",
+          "Plus ← lucide-react",
+          "MenuItem ← @/components/sidebar/MenuItem",
+          "Moon ← lucide-react",
+          "SunMedium ← lucide-react",
+          "PanelLeftOpen ← lucide-react",
+          "PanelLeftClose ← lucide-react"
+        ]
+      },
+      {
+        "path": "src/components/layouts/TopNavigation.tsx",
+        "structure": [
+          "header",
+          "  div className=\"flex min-w-0 items-center gap-3\"",
+          "    Text size=\"20\" className=\"truncate tracking-[-1px]\"",
+          "    Text size=\"24\" className=\"truncate\"",
+          "  div className=\"flex shrink-0 items-center gap-4\"",
+          "    Button variant=\"outline\" size=\"small\"",
+          "    button type=\"button\"",
+          "      Bell",
+          "    MenuTrigger",
+          "      RACButton className=\"shrink-0 cursor-pointer rounded-full\"",
+          "        Avatar size=\"md\"",
+          "      Menu",
+          "        MenuItem variant=\"danger\""
+        ],
+        "states": [],
+        "imports": [
+          "Text ← @/components/system/Text/Text",
+          "Button ← @/components/system/Button/Button",
+          "Bell ← lucide-react",
+          "MenuTrigger ← @/components/system/Menu/Menu",
+          "RACButton ← react-aria-components",
+          "Avatar ← @/components/system/Avatar/Avatar",
+          "Menu ← @/components/system/Menu/Menu",
+          "MenuItem ← @/components/system/Menu/Menu"
+        ]
+      },
+      {
+        "path": "src/features/billing/components/ActivationCodeForm.tsx",
+        "structure": [
+          "form className=\"flex flex-col gap-4\"",
+          "  Text size=\"24\"",
+          "  TextField size=\"xs\"",
+          "  div className=\"flex justify-end gap-3\"",
+          "    Button variant=\"outline\" size=\"small\"",
+          "    Button type=\"submit\" size=\"small\""
+        ],
+        "states": [],
+        "imports": [
+          "Text ← @/components/system/Text/Text",
+          "TextField ← @/components/system/TextField/TextField",
+          "Button ← @/components/system/Button/Button"
+        ]
+      },
+      {
+        "path": "src/features/billing/components/BillingEmptyIllustration.tsx",
+        "structure": [
+          "div className=\"invert-on-dark relative size-27 shrink-0\"",
+          "  div className=\"absolute left-1/2 w-27 -translate-x-1/2 -translate-y-1/2 overflow-clip\"",
+          "    div className=\"absolute\"",
+          "      div className=\"absolute\"",
+          "        img className=\"block size-full max-w-none\"",
+          "    div className=\"absolute\"",
+          "      img className=\"absolute inset-0 block size-full max-w-none\""
+        ],
+        "states": [],
+        "imports": []
+      },
+      {
+        "path": "src/features/billing/components/BillingNotice.tsx",
+        "structure": [
+          "div",
+          "  Icon",
+          "  div className=\"flex min-w-0 grow flex-col gap-0.5\"",
+          "    Text size=\"14\"",
+          "    Text size=\"12\""
+        ],
+        "states": [],
+        "imports": [
+          "Text ← @/components/system/Text/Text"
+        ]
+      },
+      {
+        "path": "src/features/billing/components/BuyCreditsForm.tsx",
+        "structure": [
+          "div className=\"flex flex-col gap-3\"",
+          "  div className=\"flex items-center gap-4\"",
+          "    Text size=\"18\" className=\"min-w-0 grow\"",
+          "    IconButton size=\"24\"",
+          "  div",
+          "    TextField size=\"medium\"",
+          "    RadioGroup className=\"grid grid-cols-2 gap-3\"",
+          "      Radio",
+          "  div className=\"flex flex-col gap-4\"",
+          "    div className=\"flex flex-col gap-1\"",
+          "      div className=\"flex items-baseline justify-between gap-3\"",
+          "        Text size=\"14\"",
+          "        Text size=\"20\" className=\"tabular-nums\"",
+          "      Text size=\"12\"",
+          "      Text size=\"12\"",
+          "      Text size=\"12\"",
+          "    Button size=\"medium\" className=\"w-full\""
+        ],
+        "states": [],
+        "imports": [
+          "Text ← @/components/system/Text/Text",
+          "IconButton ← @/components/system/IconButton/IconButton",
+          "TextField ← @/components/system/TextField/TextField",
+          "RadioGroup ← react-aria-components",
+          "Radio ← react-aria-components",
+          "Button ← @/components/system/Button/Button"
+        ]
+      },
+      {
+        "path": "src/features/billing/components/ChangeTierConfirm.tsx",
+        "structure": [
+          "div className=\"flex flex-col gap-4\"",
+          "  Text size=\"24\"",
+          "  ul className=\"flex list-disc flex-col gap-2 pl-5\"",
+          "    li",
+          "      Text",
+          "    li",
+          "      Text",
+          "    li",
+          "      Text",
+          "    li",
+          "      Text",
+          "  div className=\"flex justify-end gap-3\"",
+          "    Button variant=\"outline\" size=\"small\"",
+          "    Button size=\"small\""
+        ],
+        "states": [],
+        "imports": [
+          "Text ← @/components/system/Text/Text",
+          "Button ← @/components/system/Button/Button"
+        ]
+      },
+      {
+        "path": "src/features/billing/components/CreditsLabel.tsx",
+        "structure": [
+          "span className=\"flex items-center gap-1\""
+        ],
+        "states": [],
+        "imports": []
+      },
+      {
+        "path": "src/features/billing/components/PendingPaymentBanner.tsx",
+        "structure": [
+          "BillingNotice"
+        ],
+        "states": [],
+        "imports": [
+          "BillingNotice ← @/features/billing/components/BillingNotice"
+        ]
+      },
+      {
+        "path": "src/features/billing/components/PlanColumn.tsx",
+        "structure": [
+          "AI className=\"shrink-0\"",
+          "Icon",
+          "section",
+          "  div className=\"flex items-center gap-3\"",
+          "    p",
+          "      span className=\"t30-semibold\"",
+          "      span className=\"t16-regular\"",
+          "      span className=\"t16-regular\"",
+          "  div",
+          "    p",
+          "    div className=\"flex w-full flex-col gap-3\"",
+          "      div className=\"flex flex-col gap-2\"",
+          "        p",
+          "    ul className=\"flex w-full flex-col\"",
+          "      li className=\"flex items-center gap-2 py-2.5\"",
+          "        FeatureIcon",
+          "        span"
+        ],
+        "states": [],
+        "imports": [
+          "AI ← @/components/icons/AI"
+        ]
+      },
+      {
+        "path": "src/features/billing/components/PlanSelection.tsx",
+        "structure": [
+          "ChangeTierConfirm",
+          "ActivationCodeForm",
+          "ChangeTierDialog",
+          "UnfinishedCheckoutConfirm",
+          "section",
+          "  div className=\"flex w-full flex-col gap-12 lg:flex-row lg:items-start\"",
+          "    div className=\"flex min-w-0 flex-1 flex-col items-start gap-6\"",
+          "      div className=\"flex w-full flex-col gap-2\"",
+          "        Text size=\"18\"",
+          "        Text size=\"12\"",
+          "      button type=\"button\"",
+          "        KeyRound",
+          "    div className=\"flex flex-col gap-6 md:flex-row md:items-start\"",
+          "      PlanColumn",
+          "      PlanColumn"
+        ],
+        "states": [],
+        "imports": [
+          "ChangeTierConfirm ← @/features/billing/components/ChangeTierConfirm",
+          "ActivationCodeForm ← @/features/billing/components/ActivationCodeForm",
+          "UnfinishedCheckoutConfirm ← @/features/billing/components/UnfinishedCheckoutConfirm",
+          "Text ← @/components/system/Text/Text",
+          "KeyRound ← lucide-react",
+          "PlanColumn ← @/features/billing/components/PlanColumn"
+        ]
+      },
+      {
+        "path": "src/features/billing/components/PlanStatusHeader.tsx",
+        "structure": [
+          "BuyCreditsForm",
+          "UnsubscribeConfirm",
+          "section",
+          "  div className=\"flex min-w-0 flex-1 flex-col justify-center gap-2\"",
+          "    h2",
+          "    p",
+          "  div className=\"flex flex-wrap items-center gap-6\"",
+          "    div className=\"flex items-center gap-2\"",
+          "      span",
+          "      span",
+          "        Token",
+          "        span className=\"t18-semibold whitespace-nowrap tabular-nums\"",
+          "    div className=\"flex items-center gap-3\"",
+          "      Button variant=\"fill\" size=\"medium\"",
+          "      MenuTrigger",
+          "        IconButton size=\"36\"",
+          "        Menu",
+          "          MenuItem"
+        ],
+        "states": [],
+        "imports": [
+          "BuyCreditsForm ← @/features/billing/components/BuyCreditsForm",
+          "UnsubscribeConfirm ← @/features/billing/components/UnsubscribeConfirm",
+          "Token ← @/components/icons/Token",
+          "Button ← @/components/system/Button/Button",
+          "MenuTrigger ← @/components/system/Menu/Menu",
+          "IconButton ← @/components/system/IconButton/IconButton",
+          "Menu ← @/components/system/Menu/Menu",
+          "MenuItem ← @/components/system/Menu/Menu"
+        ]
+      },
+      {
+        "path": "src/features/billing/components/TransactionHistoryTable.tsx",
+        "structure": [
+          "tr",
+          "  td",
+          "section className=\"flex w-full flex-col gap-6\"",
+          "  Text size=\"20\"",
+          "  div",
+          "    table className=\"w-full min-w-240 table-fixed text-left\"",
+          "      thead",
+          "        tr",
+          "          th",
+          "          th",
+          "          th",
+          "          th",
+          "      tbody",
+          "        tr",
+          "          td className=\"px-6\"",
+          "            div",
+          "        StatusRow",
+          "          div className=\"flex h-24 items-center justify-center gap-3 px-6\"",
+          "            span",
+          "            Button variant=\"ghost\" size=\"small\"",
+          "        StatusRow",
+          "          div className=\"flex flex-col items-center gap-6 p-10\"",
+          "            BillingEmptyIllustration",
+          "            p",
+          "        tr",
+          "          td",
+          "          td",
+          "            div className=\"flex min-w-0 flex-col gap-1\"",
+          "              span className=\"truncate\"",
+          "              span",
+          "          td",
+          "          td",
+          "            Badge",
+          "  div",
+          "    StickyPagination className=\"pointer-events-auto\""
+        ],
+        "states": [],
+        "imports": [
+          "Text ← @/components/system/Text/Text",
+          "Button ← @/components/system/Button/Button",
+          "BillingEmptyIllustration ← @/features/billing/components/BillingEmptyIllustration",
+          "Badge ← @/components/system/Badge/Badge",
+          "StickyPagination ← @/components/common/StickyPagination"
+        ]
+      },
+      {
+        "path": "src/main.tsx",
+        "structure": [
+          "StrictMode",
+          "  ThemeProvider",
+          "    QueryClientProvider",
+          "      RootEffects",
+          "      RouterProvider",
+          "      GeneralModal",
+          "      DeleteModal",
+          "      MIToastRegion"
+        ],
+        "states": [],
+        "imports": [
+          "StrictMode ← react",
+          "ThemeProvider ← @/providers/ThemeProvider",
+          "QueryClientProvider ← @tanstack/react-query",
+          "RouterProvider ← @tanstack/react-router",
+          "GeneralModal ← @/components/modal/GeneralModal",
+          "DeleteModal ← @/components/modal/DeleteModal",
+          "MIToastRegion ← @/components/system/Toast/Toast"
+        ]
+      }
+    ]
+  },
+  "importMode": "hybrid",
+  "craft": {
+    "applies": [],
+    "suggested": [
+      "color"
+    ],
+    "exemptions": []
+  },
+  "assetsDir": "assets",
+  "fonts": [
+    {
+      "family": "Agbalumo Regular",
+      "file": "fonts/agbalumo-regular.woff2"
+    },
+    {
+      "family": "DMMono Light",
+      "file": "fonts/dmmono-light.ttf"
+    },
+    {
+      "family": "DMMono Medium",
+      "file": "fonts/dmmono-medium.ttf"
+    },
+    {
+      "family": "DMMono Medium",
+      "file": "fonts/dmmono-medium.woff2"
+    },
+    {
+      "family": "DMMono Regular",
+      "file": "fonts/dmmono-regular.ttf"
+    },
+    {
+      "family": "DMMono Regular",
+      "file": "fonts/dmmono-regular.woff2"
+    },
+    {
+      "family": "Inter 18pt Black",
+      "file": "fonts/inter-18pt-black.ttf"
+    },
+    {
+      "family": "Inter 18pt Bold",
+      "file": "fonts/inter-18pt-bold.ttf"
+    }
+  ],
+  "preview": {
+    "dir": "preview",
+    "pages": [
+      {
+        "path": "preview/colors.html",
+        "role": "colors",
+        "title": "Colors"
+      },
+      {
+        "path": "preview/typography.html",
+        "role": "typography",
+        "title": "Typography"
+      },
+      {
+        "path": "preview/spacing.html",
+        "role": "spacing",
+        "title": "Spacing"
+      },
+      {
+        "path": "preview/components-buttons.html",
+        "role": "buttons",
+        "title": "Buttons"
+      },
+      {
+        "path": "preview/components-inputs.html",
+        "role": "inputs",
+        "title": "Inputs"
+      },
+      {
+        "path": "preview/app.html",
+        "role": "app",
+        "title": "App Preview"
+      }
+    ]
+  },
+  "sourceFiles": {
+    "scanned": "source/scanned-files.json",
+    "evidence": "source/evidence.md",
+    "tokens": "source/tokens.source.json",
+    "report": "source/token-contract.report.json",
+    "snippets": "source/snippets/INDEX.json"
+  }
+}

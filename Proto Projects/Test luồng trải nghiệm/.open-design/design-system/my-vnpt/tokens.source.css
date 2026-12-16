@@ -1,0 +1,423 @@
+/* All tokens extracted from the source design system, verbatim names and values. */
+:root {
+  --content-neutral-strong: #34404B; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-neutral-medium: #717981; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-neutral-light: #9AA0A5; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-neutral-white: #FFFFFF; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-neutral-disabled: #9AA0A5; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-neutral-placeholder: #C2C6C9; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-brand-default: #3079FF; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-brand-high-contrast: #183D80; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-danger-default: #FF5040; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-danger-high-contrast: #80180F; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-warning-default: #FFBE40; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-warning-high-contrast: #936811; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-success-default: #33CC80; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-success-high-contrast: #0F7A45; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-blue-purple-default: #759AFF; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-blue-purple-strong: #161D50; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-blue-purple-medium: #263489; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-blue-purple-light: #2A3CD8; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-purple-default: #9673FF; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-purple-strong: #2A0077; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-purple-medium: #4603AF; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-purple-light: #5401D6; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-pink-neon-default: #FE74F4; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-pink-neon-strong: #510145; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-pink-neon-medium: #79166A; /* from docsite/source/inventory.json (1. Color modes) */
+  --content-support-pink-neon-light: #941484; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-neutral-strong: #9AA0A5; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-neutral-medium: #E0E0E0; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-neutral-light: #EDEDED; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-neutral-white: #FFFFFF; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-brand-default: #3079FF; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-brand-light: #ACC9FF; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-danger-default: #FF5040; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-danger-light: #FFB6AF; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-warning-default: #FFBE40; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-warning-light: #FFE4AF; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-success-default: #33CC80; /* from docsite/source/inventory.json (1. Color modes) */
+  --border-success-light: #A8F0CC; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-neutral-contrast: #34404B; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-neutral-strong: #E0E0E0; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-neutral-medium: #EDEDED; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-neutral-light: #F4F4F4; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-neutral-white: #FFFFFF; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-neutral-disabled: #E0E0E0; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-brand-strong: #3079FF; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-brand-medium: #EAF1FF; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-brand-light: #F5F8FF; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-danger-strong: #FF5040; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-danger-medium: #FFDAD7; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-danger-light: #FEF3F2; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-warning-strong: #FFBE40; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-warning-medium: #FFF2D7; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-warning-light: #FFF8EB; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-success-strong: #33CC80; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-success-medium: #D5FCE9; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-success-light: #ECFDF5; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-blue-purple-default: #759AFF; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-blue-purple-strong: #161D50; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-blue-purple-medium: #263489; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-blue-purple-light: #2A3CD8; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-purple-default: #9673FF; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-purple-strong: #2A0077; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-purple-medium: #4603AF; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-purple-light: #5401D6; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-pink-neon-default: #FE74F4; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-pink-neon-strong: #510145; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-pink-neon-medium: #79166A; /* from docsite/source/inventory.json (1. Color modes) */
+  --bg-support-pink-neon-light: #941484; /* from docsite/source/inventory.json (1. Color modes) */
+  --radius-none: 0; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-2x: 2px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-4x: 4px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-6x: 6px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-8x: 8px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-10x: 10px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-12x: 12px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-16x: 16px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-20x: 20px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-24x: 24px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-32x: 32px; /* from docsite/source/inventory.json (2. Radius) */
+  --radius-full: 999px; /* from docsite/source/inventory.json (2. Radius) */
+  --spacing-none: 0; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-2x: 2px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-4x: 4px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-6x: 6px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-8x: 8px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-12x: 12px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-16x: 16px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-20x: 20px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-24x: 24px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-32x: 32px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-40x: 40px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-48x: 48px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-64x: 64px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-80x: 80px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-96x: 96px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-128x: 128px; /* from docsite/source/inventory.json (3. Spacing) */
+  --spacing-160x: 160px; /* from docsite/source/inventory.json (3. Spacing) */
+  --font-family-ios: SF Pro Display; /* from docsite/source/inventory.json (4. Typography) */
+  --font-family-android: Inter Tight; /* from docsite/source/inventory.json (4. Typography) */
+  --font-weight-regular: Regular; /* from docsite/source/inventory.json (4. Typography) */
+  --font-weight-medium: Medium; /* from docsite/source/inventory.json (4. Typography) */
+  --font-weight-bold: Bold; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-xxs: 10px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-xs: 12px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-sm: 14px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-md: 16px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-lg: 18px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-xl: 20px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-2xl: 24px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-3xl: 28px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-4xl: 32px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-5xl: 36px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-size-6xl: 40px; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-xs: 16; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-sm: 20; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-md: 24; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-lg: 26; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-xl: 30; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-2xl: 32; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-3xl: 36; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-4xl: 40; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-5xl: 44; /* from docsite/source/inventory.json (4. Typography) */
+  --font-line-height-6xl: 52; /* from docsite/source/inventory.json (4. Typography) */
+  --transparent-white-white-10: #ffffff1a; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-white-white-20: #ffffff33; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-white-white-30: #ffffff4d; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-white-white-40: #ffffff66; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-white-white-50: #ffffff80; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-white-white-60: #ffffff99; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-white-white-70: #ffffffb2; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-white-white-80: #ffffffcc; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-white-bg-white-90: #ffffffe5; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-black-black-10: #0000001a; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-black-black-20: #00000033; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-black-black-30: #0000004d; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-black-black-40: #00000066; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-black-black-50: #00000080; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-black-black-60: #00000099; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-black-black-70: #000000b2; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-black-black-80: #000000cc; /* from docsite/source/inventory.json (1. Color modes) */
+  --transparent-black-black-90: #000000e5; /* from docsite/source/inventory.json (1. Color modes) */
+  --base-white: #FFFFFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --base-black: #000000; /* from docsite/source/inventory.json (_Global Colors) */
+  --white-alpha-1: #ffffff1a; /* from docsite/source/inventory.json (_Global Colors) */
+  --white-alpha-2: #ffffff33; /* from docsite/source/inventory.json (_Global Colors) */
+  --white-alpha-3: #ffffff4d; /* from docsite/source/inventory.json (_Global Colors) */
+  --white-alpha-4: #ffffff66; /* from docsite/source/inventory.json (_Global Colors) */
+  --white-alpha-5: #ffffff80; /* from docsite/source/inventory.json (_Global Colors) */
+  --white-alpha-6: #ffffff99; /* from docsite/source/inventory.json (_Global Colors) */
+  --white-alpha-7: #ffffffb2; /* from docsite/source/inventory.json (_Global Colors) */
+  --white-alpha-8: #ffffffcc; /* from docsite/source/inventory.json (_Global Colors) */
+  --white-alpha-9: #ffffffe5; /* from docsite/source/inventory.json (_Global Colors) */
+  --black-alpha-1: #0000001a; /* from docsite/source/inventory.json (_Global Colors) */
+  --black-alpha-2: #00000033; /* from docsite/source/inventory.json (_Global Colors) */
+  --black-alpha-3: #0000004d; /* from docsite/source/inventory.json (_Global Colors) */
+  --black-alpha-4: #00000066; /* from docsite/source/inventory.json (_Global Colors) */
+  --black-alpha-5: #00000080; /* from docsite/source/inventory.json (_Global Colors) */
+  --black-alpha-6: #00000099; /* from docsite/source/inventory.json (_Global Colors) */
+  --black-alpha-7: #000000b2; /* from docsite/source/inventory.json (_Global Colors) */
+  --black-alpha-8: #000000cc; /* from docsite/source/inventory.json (_Global Colors) */
+  --black-alpha-9: #000000e5; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-1: #F4F4F4; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-2: #EDEDED; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-3: #E0E0E0; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-4: #D6D9DB; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-5: #C2C6C9; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-6: #9AA0A5; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-7: #858C93; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-8: #717981; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-9: #5D666F; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-gray-10: #34404B; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-1: #F5F8FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-2: #EAF1FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-3: #ACC9FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-4: #83AFFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-5: #4788FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-6: #3079FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-7: #2661CC; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-8: #2255B3; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-9: #183D80; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-brand-10: #133066; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-1: #ECFDF5; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-2: #D5FCE9; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-3: #A8F0CC; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-4: #81F1B9; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-5: #60E4A2; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-6: #33CC80; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-7: #23B56C; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-8: #189758; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-9: #0F7A45; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-green-10: #096537; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-1: #FFF8EB; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-2: #FFF2D7; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-3: #FFE4AF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-4: #FFD787; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-5: #FFCD69; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-6: #FFBE40; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-7: #DB9F28; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-8: #B7831C; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-9: #936811; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-yellow-10: #7A550A; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-1: #FEF3F2; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-2: #FFDAD7; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-3: #FFB6AF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-4: #FF9187; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-5: #FF7669; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-6: #FF5040; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-7: #DB3728; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-8: #B7291C; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-9: #80180F; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-red-10: #4B0C06; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-1: #EEF7FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-2: #DAECFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-3: #BDDEFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-4: #90CAFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-5: #5CACFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-6: #358AFC; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-7: #1F6AF1; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-8: #1754DE; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-9: #1A3D8E; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-sky-10: #152756; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-1: #F0FAFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-2: #DCF3FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-3: #B9E8FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-4: #95DCFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-5: #72D1FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-6: #4FC5FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-7: #3F9ECC; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-8: #2F7699; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-9: #204F66; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-cyan-10: #102733; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-1: #FEF3EE; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-2: #FEE3D6; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-3: #FBC4AD; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-4: #F89B79; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-5: #F56F4C; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-6: #F1411E; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-7: #E22814; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-8: #BC1A12; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-9: #951817; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-sunset-10: #41090A; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-1: #FAF5F1; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-2: #F4E9E0; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-3: #E8D1C0; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-4: #D9B298; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-5: #C98D6E; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-6: #BD7252; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-7: #B05F46; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-8: #924B3C; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-9: #763F36; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-warm-10: #331A17; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-1: #ECF4FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-2: #DDEBFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-3: #C2D9FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-4: #9CBFFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-5: #759AFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-6: #5577FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-7: #2C44F4; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-8: #2A3CD8; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-9: #263489; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-blue-purple-10: #161D50; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-1: #F2F0FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-2: #E9E4FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-3: #E9E4FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-4: #B8A6FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-5: #9673FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-6: #763BFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-7: #6E12FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-8: #5401D6; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-9: #4603AF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-purple-10: #2A0077; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-1: #FFF4FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-2: #FFE7FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-3: #FFCEFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-4: #FFA8FA; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-5: #FE74F4; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-6: #F753EB; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-7: #DA1FC9; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-8: #941484; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-9: #79166A; /* from docsite/source/inventory.json (_Global Colors) */
+  --light-pink-neon-10: #510145; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-1: #111111; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-2: #212121; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-3: #212121; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-4: #292929; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-5: #383838; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-6: #464646; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-7: #676767; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-8: #959595; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-9: #D1D1D1; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-gray-10: #FAFAFA; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-1: #0B111C; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-2: #142647; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-3: #132F62; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-4: #1C3B75; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-5: #274986; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-6: #33589D; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-7: #4788FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-8: #3B7BF1; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-9: #85B4FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-brand-10: #CFE2FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-1: #0F1211; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-2: #12211A; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-3: #1A3729; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-4: #1F5C3D; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-5: #00A352; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-6: #00CC66; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-7: #3FAB75; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-8: #60E4A2; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-9: #A6F8B1; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-green-10: #D1FFD8; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-1: #13110E; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-2: #2D1F01; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-3: #3D2A00; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-4: #533B00; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-5: #5B4200; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-6: #634700; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-7: #EEB531; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-8: #F1C255; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-9: #F5CB71; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-yellow-10: #F7EACE; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-1: #170F0D; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-2: #201311; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-3: #3D120D; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-4: #66100A; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-5: #771F17; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-6: #902F25; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-7: #F14133; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-8: #F4685D; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-9: #FF907F; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-red-10: #FFD1C8; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-1: #0F1213; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-2: #102429; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-3: #0F323A; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-4: #043D49; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-5: #004554; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-6: #004D5D; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-7: #4DCFEF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-8: #72E1FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-9: #BFF0FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-cyan-10: #EBFAFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-1: #16100F; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-2: #341A13; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-3: #4B2117; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-4: #5F2516; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-5: #73240F; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-6: #871E00; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-7: #E5532E; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-8: #FB6743; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-9: #FFD4CA; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-sunset-10: #FFEBE6; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-1: #1D1715; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-2: #2C1F1A; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-3: #462E23; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-4: #56382C; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-5: #6B4637; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-6: #8A5A46; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-7: #BD7252; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-8: #AF6646; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-9: #ECAB8F; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-warm-10: #FADBCF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-1: #0B1020; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-2: #0F162A; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-3: #132154; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-4: #182971; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-5: #273E98; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-6: #3856CC; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-7: #2C44F4; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-8: #91B2FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-9: #D1E1FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-blue-purple-10: #EBF2FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-1: #100E21; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-2: #17132D; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-3: #261856; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-4: #3C1E88; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-5: #462A98; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-6: #6743D7; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-7: #6E12FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-8: #B2A7FF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-9: #D2CCFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-purple-10: #F3EBFF; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-1: #191016; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-2: #32192A; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-3: #542646; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-4: #70296C; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-5: #9F2D97; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-6: #D138C7; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-7: #F753EB; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-8: #FF99F8; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-9: #FFD4FC; /* from docsite/source/inventory.json (_Global Colors) */
+  --dark-pink-neon-10: #FFEEFE; /* from docsite/source/inventory.json (_Global Colors) */
+  --0x: 0; /* from docsite/source/inventory.json (_Global Dimension) */
+  --2x: 2px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --4x: 4px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --6x: 6px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --8x: 8px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --10x: 10px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --12x: 12px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --14x: 14px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --16x: 16px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --18x: 18px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --20x: 20px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --24x: 24px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --26x: 26px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --28x: 28px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --30x: 30px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --32x: 32px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --36x: 36px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --40x: 40px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --44x: 44px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --48x: 48px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --52x: 52px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --56x: 56px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --60x: 60px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --64x: 64px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --80x: 80px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --96x: 96px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --128x: 128px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --160x: 160px; /* from docsite/source/inventory.json (_Global Dimension) */
+  --999x: 999px; /* from docsite/source/inventory.json (_Global Dimension) */
+}

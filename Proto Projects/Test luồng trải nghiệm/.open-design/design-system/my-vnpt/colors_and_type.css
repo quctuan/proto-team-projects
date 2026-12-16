@@ -1,0 +1,45 @@
+:root {
+  --my-vnpt-background: #fbfaf7;
+  --my-vnpt-surface: #ffffff;
+  --my-vnpt-surface-muted: #f4f1ec;
+  --my-vnpt-foreground: #1f1d1b;
+  --my-vnpt-muted: #706b65;
+  --my-vnpt-border: #ddd8d0;
+  --my-vnpt-accent: #d66f4d;
+  --my-vnpt-success: #5d8f5a;
+  --my-vnpt-font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --my-vnpt-font-serif: Georgia, "Times New Roman", serif;
+  --my-vnpt-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --my-vnpt-radius-sm: 6px;
+  --my-vnpt-radius-md: 10px;
+  --my-vnpt-radius-lg: 16px;
+  --my-vnpt-space-1: 4px;
+  --my-vnpt-space-2: 8px;
+  --my-vnpt-space-3: 12px;
+  --my-vnpt-space-4: 16px;
+  --my-vnpt-space-6: 24px;
+  --my-vnpt-space-8: 32px;
+
+  --color-background: var(--my-vnpt-background);
+  --color-surface: var(--my-vnpt-surface);
+  --color-background-soft: var(--my-vnpt-surface-muted);
+  --color-text: var(--my-vnpt-foreground);
+  --color-text-1: var(--my-vnpt-foreground);
+  --color-text-secondary: var(--my-vnpt-muted);
+  --color-border: var(--my-vnpt-border);
+  --color-primary: var(--my-vnpt-accent);
+  --color-primary-soft: color-mix(in srgb, var(--my-vnpt-accent) 14%, transparent);
+  --font-family: var(--my-vnpt-font-sans);
+  --code-font-family: var(--my-vnpt-font-mono);
+  --radius-control: var(--my-vnpt-radius-sm);
+  --radius-card: var(--my-vnpt-radius-md);
+  --space-2: var(--my-vnpt-space-2);
+  --space-3: var(--my-vnpt-space-3);
+  --space-4: var(--my-vnpt-space-4);
+}
+
+.od-design-system-preview {
+  color: var(--my-vnpt-foreground);
+  background: var(--my-vnpt-background);
+  font-family: var(--my-vnpt-font-sans);
+}

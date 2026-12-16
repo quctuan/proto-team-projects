@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "components": [
+    {
+      "name": "Buttons",
+      "slug": "buttons",
+      "path": "source/components/buttons.tsx",
+      "variantCount": 3,
+      "componentNames": [
+        "ButtonsButtonGlass",
+        "ButtonsButtonWithoutGlass",
+        "ButtonsButtonSemantic"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/11649-12205.json",
+        "docsite/source/live-contexts/11654-194.json",
+        "docsite/source/live-contexts/13471-19931.json"
+      ]
+    },
+    {
+      "name": "Buttons Button",
+      "slug": "buttons-button",
+      "path": "source/components/buttons-button.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "ButtonsButton"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/4-3572.json"
+      ]
+    },
+    {
+      "name": "Inputs",
+      "slug": "inputs",
+      "path": "source/components/inputs.tsx",
+      "variantCount": 5,
+      "componentNames": [
+        "InputsTextArea",
+        "InputsInputType",
+        "InputsSearchInput",
+        "TypeCursor",
+        "InputsBigInput"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/1-1335.json",
+        "docsite/source/live-contexts/1-1430.json",
+        "docsite/source/live-contexts/2216-1192.json",
+        "docsite/source/live-contexts/3254-3394.json",
+        "docsite/source/live-contexts/5201-8821.json"
+      ]
+    },
+    {
+      "name": "Top Navigation",
+      "slug": "top-navigation",
+      "path": "source/components/top-navigation.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "TopNavigationBar"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/12564-11487.json"
+      ]
+    },
+    {
+      "name": "Navigation Option",
+      "slug": "navigation-option",
+      "path": "source/components/navigation-option.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "NavigationOption"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/15484-1207.json"
+      ]
+    },
+    {
+      "name": "Menu Bar",
+      "slug": "menu-bar",
+      "path": "source/components/menu-bar.tsx",
+      "variantCount": 5,
+      "componentNames": [
+        "Tab",
+        "QuickActions",
+        "MenuBarWithoutGlass",
+        "MenuStack",
+        "MenuBar"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/11498-1041.json",
+        "docsite/source/live-contexts/11768-14001.json",
+        "docsite/source/live-contexts/12200-194.json",
+        "docsite/source/live-contexts/13466-16727.json",
+        "docsite/source/live-contexts/16793-14864.json"
+      ]
+    },
+    {
+      "name": "Tabs",
+      "slug": "tabs",
+      "path": "source/components/tabs.tsx",
+      "variantCount": 5,
+      "componentNames": [
+        "SegmentedControlElement",
+        "TabStates",
+        "PillTabs",
+        "SegmentedControl"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/14004-2254.json",
+        "docsite/source/live-contexts/14053-3541.json",
+        "docsite/source/live-contexts/14076-2312.json",
+        "docsite/source/live-contexts/4-3850.json",
+        "docsite/source/live-contexts/4-3855.json"
+      ]
+    },
+    {
+      "name": "Cell item",
+      "slug": "cell-item",
+      "path": "source/components/cell-item.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "CellItem"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/16567-25805.json"
+      ]
+    },
+    {
+      "name": "Bottomsheet",
+      "slug": "bottomsheet",
+      "path": "source/components/bottomsheet.tsx",
+      "variantCount": 2,
+      "componentNames": [
+        "TitleDescription",
+        "KeyboardNumbers",
+        "Keyboard",
+        "HomeIndicator",
+        "BottomSheet"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/10376-13978.json",
+        "docsite/source/live-contexts/4797-1123.json"
+      ]
+    },
+    {
+      "name": "Popup",
+      "slug": "popup",
+      "path": "source/components/popup.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Image"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/5275-1456.json"
+      ]
+    },
+    {
+      "name": "Badge",
+      "slug": "badge",
+      "path": "source/components/badge.tsx",
+      "variantCount": 74,
+      "componentNames": [
+        "Badge"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/15841-6815.json",
+        "docsite/source/live-contexts/15841-6817.json",
+        "docsite/source/live-contexts/15841-6820.json",
+        "docsite/source/live-contexts/15841-6823.json",
+        "docsite/source/live-contexts/15841-6826.json",
+        "docsite/source/live-contexts/15841-6892.json",
+        "docsite/source/live-contexts/4690-7816.json",
+        "docsite/source/live-contexts/4690-7818.json",
+        "docsite/source/live-contexts/4690-7820.json",
+        "docsite/source/live-contexts/4690-7822.json"
+      ]
+    },
+    {
+      "name": "Alert",
+      "slug": "alert",
+      "path": "source/components/alert.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Alert"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/4-3779.json"
+      ]
+    },
+    {
+      "name": "Banner",
+      "slug": "banner",
+      "path": "source/components/banner.tsx",
+      "variantCount": 16,
+      "componentNames": [
+        "BannerOnboardGoiCc",
+        "BannerSlider"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/11034-81238.json",
+        "docsite/source/live-contexts/20281-12281.json",
+        "docsite/source/live-contexts/20281-12313.json",
+        "docsite/source/live-contexts/20281-12434.json",
+        "docsite/source/live-contexts/20281-12455.json",
+        "docsite/source/live-contexts/20283-12814.json",
+        "docsite/source/live-contexts/20283-12848.json",
+        "docsite/source/live-contexts/20283-12875.json",
+        "docsite/source/live-contexts/20288-9848.json",
+        "docsite/source/live-contexts/20288-9849.json"
+      ]
+    },
+    {
+      "name": "Snackbar",
+      "slug": "snackbar",
+      "path": "source/components/snackbar.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Snackbar"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/12542-188.json"
+      ]
+    },
+    {
+      "name": "Snack Message",
+      "slug": "snack-message",
+      "path": "source/components/snack-message.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "SnackMessage"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/12539-1350.json"
+      ]
+    },
+    {
+      "name": "Toggle",
+      "slug": "toggle",
+      "path": "source/components/toggle.tsx",
+      "variantCount": 5,
+      "componentNames": [
+        "Toggle"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/18734-1163.json",
+        "docsite/source/live-contexts/18734-70.json",
+        "docsite/source/live-contexts/4-3489.json",
+        "docsite/source/live-contexts/4-3490.json",
+        "docsite/source/live-contexts/4-3493.json"
+      ]
+    },
+    {
+      "name": "Switch Languages",
+      "slug": "switch-languages",
+      "path": "source/components/switch-languages.tsx",
+      "variantCount": 2,
+      "componentNames": [
+        "SwitchLanguage02",
+        "SwitchLanguages01"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/11852-10923.json",
+        "docsite/source/live-contexts/12630-11475.json"
+      ]
+    },
+    {
+      "name": "Checkbox & Radio Option",
+      "slug": "checkbox-radio-option",
+      "path": "source/components/checkbox-radio-option.tsx",
+      "variantCount": 4,
+      "componentNames": [
+        "Radio",
+        "CheckBox",
+        "RadioOption",
+        "CheckboxOption"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/4-3373.json",
+        "docsite/source/live-contexts/4-3380.json",
+        "docsite/source/live-contexts/4-3397.json",
+        "docsite/source/live-contexts/4-3407.json"
+      ]
+    },
+    {
+      "name": "Filter",
+      "slug": "filter",
+      "path": "source/components/filter.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Filter"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/11824-1804.json"
+      ]
+    },
+    {
+      "name": "Avatar",
+      "slug": "avatar",
+      "path": "source/components/avatar.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Avatar"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/4-3739.json"
+      ]
+    },
+    {
+      "name": "Divider",
+      "slug": "divider",
+      "path": "source/components/divider.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Divider"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/4-3817.json"
+      ]
+    },
+    {
+      "name": "Section Header",
+      "slug": "section-header",
+      "path": "source/components/section-header.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "SectionHeader"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/13396-18806.json"
+      ]
+    },
+    {
+      "name": "Progress Bar",
+      "slug": "progress-bar",
+      "path": "source/components/progress-bar.tsx",
+      "variantCount": 2,
+      "componentNames": [
+        "ProgressBarCircle",
+        "ProgressBarLine"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/11034-75592.json",
+        "docsite/source/live-contexts/12029-4124.json"
+      ]
+    },
+    {
+      "name": "Steps",
+      "slug": "steps",
+      "path": "source/components/steps.tsx",
+      "variantCount": 4,
+      "componentNames": [
+        "StepProgressBase",
+        "StepBase",
+        "StepperStepProgress",
+        "StepperStepHorizontal"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/12029-1436.json",
+        "docsite/source/live-contexts/12029-1443.json",
+        "docsite/source/live-contexts/15960-596.json",
+        "docsite/source/live-contexts/16060-1086.json"
+      ]
+    },
+    {
+      "name": "OTP",
+      "slug": "otp",
+      "path": "source/components/otp.tsx",
+      "variantCount": 2,
+      "componentNames": [
+        "OtpField",
+        "OtpInput"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/11882-750.json",
+        "docsite/source/live-contexts/11882-758.json"
+      ]
+    },
+    {
+      "name": "Empty State",
+      "slug": "empty-state",
+      "path": "source/components/empty-state.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "EmptyState"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/116-9547.json"
+      ]
+    },
+    {
+      "name": "Skeleton Loading",
+      "slug": "skeleton-loading",
+      "path": "source/components/skeleton-loading.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "SkeletonLoading"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/10439-5132.json"
+      ]
+    },
+    {
+      "name": "Tooltip",
+      "slug": "tooltip",
+      "path": "source/components/tooltip.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Tooltips"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/4475-381.json"
+      ]
+    },
+    {
+      "name": "Nudge",
+      "slug": "nudge",
+      "path": "source/components/nudge.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "IllustrationMeaning",
+        "Nudge"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/14320-24599.json"
+      ]
+    },
+    {
+      "name": "Status",
+      "slug": "status",
+      "path": "source/components/status.tsx",
+      "variantCount": 3,
+      "componentNames": [
+        "StatusStatusDot",
+        "StatusTagIcon",
+        "StatusStatusChip"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/11817-12115.json",
+        "docsite/source/live-contexts/13949-3166.json",
+        "docsite/source/live-contexts/26-25077.json"
+      ]
+    },
+    {
+      "name": "Pagination",
+      "slug": "pagination",
+      "path": "source/components/pagination.tsx",
+      "variantCount": 6,
+      "componentNames": [
+        "Dot",
+        "Slider",
+        "SliderWithoutGlass",
+        "DotVariables"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/12230-22579.json",
+        "docsite/source/live-contexts/12235-48.json",
+        "docsite/source/live-contexts/19065-9370.json",
+        "docsite/source/live-contexts/19065-9372.json",
+        "docsite/source/live-contexts/8097-6510.json",
+        "docsite/source/live-contexts/8097-6515.json"
+      ]
+    },
+    {
+      "name": "Information Message",
+      "slug": "information-message",
+      "path": "source/components/information-message.tsx",
+      "variantCount": 5,
+      "componentNames": [
+        "InfoMessage"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/10437-4709.json",
+        "docsite/source/live-contexts/10437-4711.json",
+        "docsite/source/live-contexts/116-9462.json",
+        "docsite/source/live-contexts/14994-263.json",
+        "docsite/source/live-contexts/19917-7577.json"
+      ]
+    },
+    {
+      "name": "Instruction",
+      "slug": "instruction",
+      "path": "source/components/instruction.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Instruction"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/4-3837.json"
+      ]
+    },
+    {
+      "name": "Keyboard",
+      "slug": "keyboard",
+      "path": "source/components/keyboard.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "KeyboardNumbers",
+        "Keyboard"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/12841-423.json"
+      ]
+    },
+    {
+      "name": "Mini App",
+      "slug": "mini-app",
+      "path": "source/components/mini-app.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "IconUtilities",
+        "Dot",
+        "Time",
+        "IPhoneXOrNewer",
+        "Toggle",
+        "File",
+        "ArrowCurveUpRight",
+        "Camera"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/15551-812.json"
+      ]
+    },
+    {
+      "name": "Overlay",
+      "slug": "overlay",
+      "path": "source/components/overlay.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Overlay"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/12489-16700.json"
+      ]
+    },
+    {
+      "name": "Select Location",
+      "slug": "select-location",
+      "path": "source/components/select-location.tsx",
+      "variantCount": 1,
+      "componentNames": [
+        "Radio",
+        "SelectLocation"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/12834-6089.json"
+      ]
+    },
+    {
+      "name": "Select subscription",
+      "slug": "select-subscription",
+      "path": "source/components/select-subscription.tsx",
+      "variantCount": 2,
+      "componentNames": [
+        "SelectSubscription",
+        "SelectSubscription1",
+        "SelectSubscription2"
+      ],
+      "sourcePaths": [
+        "docsite/source/live-contexts/17966-1067.json",
+        "docsite/source/live-contexts/17971-36713.json"
+      ]
+    }
+  ]
+}

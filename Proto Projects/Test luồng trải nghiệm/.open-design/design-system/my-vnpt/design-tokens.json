@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "format": "od-design-tokens/v1",
+  "contract": "TOKEN_SCHEMA",
+  "generatedAt": "2026-12-15T18:06:39.324Z",
+  "source": {
+    "tokensCss": "tokens.css",
+    "tokenContractReport": "source/token-contract.report.json"
+  },
+  "summary": {
+    "totalTokens": 56,
+    "declaredTokens": 56,
+    "sourceBackedTokens": 34,
+    "sourceBackedA1": 19,
+    "requiredA1": 26,
+    "fallbackTokens": 19,
+    "aliasTokens": 3,
+    "score": 74,
+    "grade": "usable",
+    "recommendRebuild": false
+  },
+  "tokens": [
+    {
+      "name": "--bg",
+      "value": "#F5F8FF",
+      "type": "color",
+      "layer": "A1-identity",
+      "confidence": "medium",
+      "reason": "Mapped source token --bg-brand-light to --bg by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (1. Color modes)"
+      ],
+      "sourceName": "--bg-brand-light"
+    },
+    {
+      "name": "--surface",
+      "value": "#ffffff",
+      "type": "color",
+      "layer": "A1-identity",
+      "confidence": "low",
+      "reason": "No source-backed A1 value found; using conservative importer default.",
+      "sources": []
+    },
+    {
+      "name": "--surface-warm",
+      "value": "var(--surface)",
+      "type": "color",
+      "layer": "B-slot",
+      "confidence": "alias",
+      "reason": "No richer source tier found; using schema alias var(--surface).",
+      "sources": []
+    },
+    {
+      "name": "--fg",
+      "value": "#34404B",
+      "type": "color",
+      "layer": "A1-identity",
+      "confidence": "medium",
+      "reason": "Mapped source token --content-neutral-strong to --fg by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (1. Color modes)"
+      ],
+      "sourceName": "--content-neutral-strong"
+    },
+    {
+      "name": "--fg-2",
+      "value": "var(--fg)",
+      "type": "color",
+      "layer": "B-slot",
+      "confidence": "alias",
+      "reason": "No richer source tier found; using schema alias var(--fg).",
+      "sources": []
+    },
+    {
+      "name": "--muted",
+      "value": "#C2C6C9",
+      "type": "color",
+      "layer": "A1-identity",
+      "confidence": "medium",
+      "reason": "Mapped source token --content-neutral-placeholder to --muted by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (1. Color modes)"
+      ],
+      "sourceName": "--content-neutral-placeholder"
+    },
+    {
+      "name": "--meta",
+      "value": "#9AA0A5",
+      "type": "color",
+      "layer": "B-slot",
+      "confidence": "medium",
+      "reason": "Mapped source token --content-neutral-light to --meta by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (1. Color modes)"
+      ],
+      "sourceName": "--content-neutral-light"
+    },
+    {
+      "name": "--border",
+      "value": "#E0E0E0",
+      "type": "color",
+      "layer": "A1-identity",
+      "confidence": "medium",
+      "reason": "Mapped source token --border-neutral-medium to --border by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (1. Color modes)"
+      ],
+      "sourceName": "--border-neutral-medium"
+    },
+    {
+      "name": "--border-soft",
+      "value": "var(--border)",
+      "type": "color",
+      "layer": "B-slot",
+      "confidence": "alias",
+      "reason": "No richer source tier found; using schema alias var(--border).",
+      "sources": []
+    },
+    {
+      "name": "--accent",
+      "value": "#3079FF",
+      "type": "color",
+      "layer": "A1-identity",
+      "confidence": "medium",
+      "reason": "Mapped source token --content-brand-default to --accent by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (1. Color modes)"
+      ],
+      "sourceName": "--content-brand-default"
+    },
+    {
+      "name": "--accent-on",
+      "value": "#ffffff",
+      "type": "color",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--accent-hover",
+      "value": "color-mix(in oklab, var(--accent), black 8%)",
+      "type": "color",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--accent-active",
+      "value": "color-mix(in oklab, var(--accent), black 14%)",
+      "type": "color",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--success",
+      "value": "#33CC80",
+      "type": "color",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped source token --content-success-default to --success by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (1. Color modes)"
+      ],
+      "sourceName": "--content-success-default"
+    },
+    {
+      "name": "--warn",
+      "value": "#FFBE40",
+      "type": "color",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped source token --content-warning-default to --warn by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (1. Color modes)"
+      ],
+      "sourceName": "--content-warning-default"
+    },
+    {
+      "name": "--danger",
+      "value": "#FF5040",
+      "type": "color",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped source token --content-danger-default to --danger by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (1. Color modes)"
+      ],
+      "sourceName": "--content-danger-default"
+    },
+    {
+      "name": "--font-display",
+      "value": "SF Pro Display",
+      "type": "fontFamily",
+      "layer": "A1-identity",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-family-ios to --font-display by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-family-ios"
+    },
+    {
+      "name": "--font-body",
+      "value": "Inter Tight",
+      "type": "fontFamily",
+      "layer": "A1-identity",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-family-android to --font-body by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-family-android"
+    },
+    {
+      "name": "--font-mono",
+      "value": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Monaco, Consolas, monospace",
+      "type": "fontFamily",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--text-xs",
+      "value": "12px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-size-xs to --text-xs by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-size-xs"
+    },
+    {
+      "name": "--text-sm",
+      "value": "14px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-size-sm to --text-sm by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-size-sm"
+    },
+    {
+      "name": "--text-base",
+      "value": "16px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-size-md to --text-base by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-size-md"
+    },
+    {
+      "name": "--text-lg",
+      "value": "18px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-size-lg to --text-lg by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-size-lg"
+    },
+    {
+      "name": "--text-xl",
+      "value": "20px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-size-xl to --text-xl by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-size-xl"
+    },
+    {
+      "name": "--text-2xl",
+      "value": "24px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-size-2xl to --text-2xl by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-size-2xl"
+    },
+    {
+      "name": "--text-3xl",
+      "value": "28px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-size-3xl to --text-3xl by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-size-3xl"
+    },
+    {
+      "name": "--text-4xl",
+      "value": "32px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-size-4xl to --text-4xl by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-size-4xl"
+    },
+    {
+      "name": "--leading-body",
+      "value": "24",
+      "type": "number",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-line-height-md to --leading-body by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-line-height-md"
+    },
+    {
+      "name": "--leading-tight",
+      "value": "20",
+      "type": "number",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --font-line-height-sm to --leading-tight by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (4. Typography)"
+      ],
+      "sourceName": "--font-line-height-sm"
+    },
+    {
+      "name": "--tracking-display",
+      "value": "0",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "low",
+      "reason": "No source-backed A1 value found; using conservative importer default.",
+      "sources": []
+    },
+    {
+      "name": "--space-1",
+      "value": "4px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped spacing token --spacing-4x (4px) to --space-1 by pixel tier.",
+      "sources": [
+        "docsite/source/inventory.json (3. Spacing)"
+      ],
+      "sourceName": "--spacing-4x"
+    },
+    {
+      "name": "--space-2",
+      "value": "8px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped spacing token --spacing-8x (8px) to --space-2 by pixel tier.",
+      "sources": [
+        "docsite/source/inventory.json (3. Spacing)"
+      ],
+      "sourceName": "--spacing-8x"
+    },
+    {
+      "name": "--space-3",
+      "value": "12px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped spacing token --spacing-12x (12px) to --space-3 by pixel tier.",
+      "sources": [
+        "docsite/source/inventory.json (3. Spacing)"
+      ],
+      "sourceName": "--spacing-12x"
+    },
+    {
+      "name": "--space-4",
+      "value": "16px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped spacing token --spacing-16x (16px) to --space-4 by pixel tier.",
+      "sources": [
+        "docsite/source/inventory.json (3. Spacing)"
+      ],
+      "sourceName": "--spacing-16x"
+    },
+    {
+      "name": "--space-5",
+      "value": "20px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped spacing token --spacing-20x (20px) to --space-5 by pixel tier.",
+      "sources": [
+        "docsite/source/inventory.json (3. Spacing)"
+      ],
+      "sourceName": "--spacing-20x"
+    },
+    {
+      "name": "--space-6",
+      "value": "24px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped spacing token --spacing-24x (24px) to --space-6 by pixel tier.",
+      "sources": [
+        "docsite/source/inventory.json (3. Spacing)"
+      ],
+      "sourceName": "--spacing-24x"
+    },
+    {
+      "name": "--space-8",
+      "value": "32px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped spacing token --spacing-32x (32px) to --space-8 by pixel tier.",
+      "sources": [
+        "docsite/source/inventory.json (3. Spacing)"
+      ],
+      "sourceName": "--spacing-32x"
+    },
+    {
+      "name": "--space-12",
+      "value": "48px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--section-y-desktop",
+      "value": "96px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --spacing-96x to --section-y-desktop by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (3. Spacing)"
+      ],
+      "sourceName": "--spacing-96x"
+    },
+    {
+      "name": "--section-y-tablet",
+      "value": "68px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "low",
+      "reason": "No source-backed A1 value found; using conservative importer default.",
+      "sources": []
+    },
+    {
+      "name": "--section-y-phone",
+      "value": "48px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "medium",
+      "reason": "Mapped source token --spacing-48x to --section-y-phone by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (3. Spacing)"
+      ],
+      "sourceName": "--spacing-48x"
+    },
+    {
+      "name": "--radius-sm",
+      "value": "4px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped source token --radius-4x to --radius-sm by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (2. Radius)"
+      ],
+      "sourceName": "--radius-4x"
+    },
+    {
+      "name": "--radius-md",
+      "value": "10px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped source token --radius-10x to --radius-md by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (2. Radius)"
+      ],
+      "sourceName": "--radius-10x"
+    },
+    {
+      "name": "--radius-lg",
+      "value": "16px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped source token --radius-16x to --radius-lg by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (2. Radius)"
+      ],
+      "sourceName": "--radius-16x"
+    },
+    {
+      "name": "--radius-pill",
+      "value": "999px",
+      "type": "dimension",
+      "layer": "A2",
+      "confidence": "medium",
+      "reason": "Mapped source token --radius-full to --radius-pill by role/name heuristic.",
+      "sources": [
+        "docsite/source/inventory.json (2. Radius)"
+      ],
+      "sourceName": "--radius-full"
+    },
+    {
+      "name": "--elev-flat",
+      "value": "none",
+      "type": "shadow",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--elev-ring",
+      "value": "0 0 0 1px var(--border)",
+      "type": "shadow",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--elev-raised",
+      "value": "0 2px 8px color-mix(in oklab, var(--fg), transparent 92%)",
+      "type": "shadow",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--focus-ring",
+      "value": "0 0 0 3px color-mix(in oklab, var(--accent), transparent 70%)",
+      "type": "shadow",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--motion-fast",
+      "value": "150ms",
+      "type": "duration",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--motion-base",
+      "value": "200ms",
+      "type": "duration",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--ease-standard",
+      "value": "cubic-bezier(0.2, 0, 0, 1)",
+      "type": "cubicBezier",
+      "layer": "A2",
+      "confidence": "fallback",
+      "reason": "No source-backed value found; using TOKEN_SCHEMA A2 fallback.",
+      "sources": []
+    },
+    {
+      "name": "--container-max",
+      "value": "1120px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "low",
+      "reason": "No source-backed A1 value found; using conservative importer default.",
+      "sources": []
+    },
+    {
+      "name": "--container-gutter-desktop",
+      "value": "32px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "low",
+      "reason": "No source-backed A1 value found; using conservative importer default.",
+      "sources": []
+    },
+    {
+      "name": "--container-gutter-tablet",
+      "value": "24px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "low",
+      "reason": "No source-backed A1 value found; using conservative importer default.",
+      "sources": []
+    },
+    {
+      "name": "--container-gutter-phone",
+      "value": "16px",
+      "type": "dimension",
+      "layer": "A1-structure",
+      "confidence": "low",
+      "reason": "No source-backed A1 value found; using conservative importer default.",
+      "sources": []
+    }
+  ]
+}

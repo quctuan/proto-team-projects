@@ -1,0 +1,188 @@
+{
+  "project": {
+    "id": "ab0ace0e-6ca5-4f8a-b1ff-3ffc0d3e8f29",
+    "conversationId": "3fa86ebd-9ff0-40ee-a856-eec399fb4953",
+    "synced": {}
+  },
+  "history": [],
+  "turns": [
+    {
+      "id": "8b86512f-6a74-4ef3-9b84-b7db85faf5be",
+      "message": "build canvas fiora lên trên này cho t, lấy source FE trong repo Design system",
+      "mentions": [],
+      "context": [],
+      "options": {
+        "agentId": "antigravity",
+        "mode": "Build",
+        "model": {
+          "id": "gemini-4-neon-low",
+          "label": "Gemini 4 Neon (Low)",
+          "detail": "Antigravity"
+        },
+        "skill": null,
+        "files": []
+      },
+      "pageId": "d296e4e1-895f-4fa0-8f30-f56bd712ef94",
+      "pageName": "Fiora canvas",
+      "baseRevisionId": null,
+      "steps": [
+        {
+          "id": "agy-thought-0",
+          "kind": "thought",
+          "label": "Thinking",
+          "status": "running"
+        },
+        {
+          "id": "agy-step-3",
+          "kind": "explore",
+          "label": "Explored files",
+          "file": "src/App.tsx",
+          "status": "done"
+        },
+        {
+          "id": "agy-step-4",
+          "kind": "explore",
+          "label": "Explored files",
+          "file": "src/globals.css",
+          "status": "done"
+        },
+        {
+          "id": "agy-step-5",
+          "kind": "explore",
+          "label": "Explored files",
+          "file": "package.json",
+          "status": "done"
+        },
+        {
+          "id": "agy-step-6",
+          "kind": "explore",
+          "label": "Explored files",
+          "file": ".design-system/source/components/canvastoolbar.tsx",
+          "status": "done"
+        },
+        {
+          "id": "agy-step-7",
+          "kind": "explore",
+          "label": "Explored files",
+          "file": "src/components/ui/proto-source/3a227c39197f/src/features/projects/components/detail/canvas/shared/ToolbarShell.tsx",
+          "status": "done"
+        },
+        {
+          "id": "agy-step-8",
+          "kind": "explore",
+          "label": "Explored files",
+          "file": "src/components/ui/proto-source/3a227c39197f/src/components/common/ZoomControl.tsx",
+          "status": "done"
+        },
+        {
+          "id": "agy-step-9",
+          "kind": "explore",
+          "label": "Explored files",
+          "file": "src/components/ui/proto-source/3a227c39197f/src/features/projects/shell/leftPanel/AddNodeButton.tsx",
+          "status": "done"
+        }
+      ],
+      "response": "Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 106h4m52s.",
+      "createdAt": 1797353103268,
+      "failed": true,
+      "respondedAt": 1797353123551
+    },
+    {
+      "id": "17de74d9-dd56-45a5-ae90-4b857b5ab83e",
+      "message": "build canvas fiora lên trên này cho t, lấy source FE trong repo Design system",
+      "mentions": [],
+      "context": [],
+      "options": {
+        "agentId": "codex",
+        "mode": "Build",
+        "model": {
+          "id": "gpt-5.6-luna",
+          "label": "GPT-5.6-Luna",
+          "detail": "Codex"
+        },
+        "skill": null,
+        "files": []
+      },
+      "pageId": "d296e4e1-895f-4fa0-8f30-f56bd712ef94",
+      "pageName": "Fiora canvas",
+      "baseRevisionId": null,
+      "steps": [
+        {
+          "id": "codex-thought-0",
+          "kind": "thought",
+          "label": "Thinking",
+          "status": "running"
+        }
+      ],
+      "response": "Codex produced no output for 5 minutes.",
+      "createdAt": 1797353143759,
+      "failed": true,
+      "respondedAt": 1797353447191
+    },
+    {
+      "id": "ffa25d51-065d-498d-83b5-33604e54b89e",
+      "message": "build canvas fiora lên trên này cho t, lấy source FE trong repo Design system",
+      "mentions": [],
+      "context": [],
+      "options": {
+        "agentId": "antigravity",
+        "mode": "Build",
+        "model": {
+          "id": "claude-sonnet-5-5-low",
+          "label": "Claude Sonnet 5.5 (Low)",
+          "detail": "Antigravity"
+        },
+        "skill": null,
+        "files": []
+      },
+      "pageId": "d296e4e1-895f-4fa0-8f30-f56bd712ef94",
+      "pageName": "Fiora canvas",
+      "baseRevisionId": null,
+      "steps": [
+        {
+          "id": "agy-thought-0",
+          "kind": "thought",
+          "label": "Thinking",
+          "status": "running"
+        }
+      ],
+      "response": "Third-party quota reached. Please switch to Gemini models or upgrade your subscription to increase your limits. Resets in 11h1m38s.",
+      "createdAt": 1797353533056,
+      "failed": true,
+      "respondedAt": 1797353544064
+    },
+    {
+      "id": "9dfec480-0ab7-49b1-8a92-4594d4aa38a0",
+      "message": "build canvas fiora lên trên này cho t, lấy source FE trong repo Design system",
+      "mentions": [],
+      "context": [],
+      "options": {
+        "agentId": "antigravity",
+        "mode": "Build",
+        "model": {
+          "id": "gemini-4-carbon-low",
+          "label": "Gemini 4 Carbon (Low)",
+          "detail": "Antigravity"
+        },
+        "skill": null,
+        "files": []
+      },
+      "pageId": "d296e4e1-895f-4fa0-8f30-f56bd712ef94",
+      "pageName": "Fiora canvas",
+      "baseRevisionId": null,
+      "steps": [
+        {
+          "id": "agy-thought-0",
+          "kind": "thought",
+          "label": "Thinking",
+          "status": "running"
+        }
+      ],
+      "response": "Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 105h57m26s.",
+      "createdAt": 1797353562106,
+      "failed": true,
+      "respondedAt": 1797353568929
+    }
+  ],
+  "revisionPreferences": {}
+}

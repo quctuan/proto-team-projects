@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fiora app preview</title>
+    <link rel="stylesheet" href="../tokens.css" />
+    <style>
+      body { margin: 0; font-family: var(--font-body); color: var(--fg); background: var(--bg); }
+      main { max-width: 1040px; margin: 0 auto; padding: var(--space-8) var(--space-5); }
+      h1 { font-size: var(--text-3xl); line-height: var(--leading-tight); }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-4); }
+      .swatch, .meter, label { display: grid; gap: var(--space-2); padding: var(--space-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); }
+      .swatch div { height: 96px; border-radius: var(--radius-sm); border: 1px solid var(--border-soft); }
+      .meter span { display: block; height: 20px; background: var(--accent); border-radius: var(--radius-sm); }
+      button { border: 1px solid transparent; border-radius: var(--radius-md); padding: .7rem 1rem; font: inherit; }
+      .primary { background: var(--accent); color: var(--accent-on); }
+      .secondary { background: var(--surface-warm); border-color: var(--border); color: var(--fg); }
+      input, textarea { border: 1px solid var(--border); border-radius: var(--radius-md); padding: .75rem; font: inherit; color: var(--fg); background: var(--surface); }
+      .app-shell { display: grid; grid-template-columns: 240px 1fr; min-height: 420px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+      aside { padding: var(--space-5); background: var(--surface-warm); border-right: 1px solid var(--border); }
+      aside nav { margin-top: var(--space-5); color: var(--muted); line-height: 2; }
+      .app-shell main { margin: 0; padding: var(--space-6); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>Generated preview</p>
+      <h1>App preview</h1>
+      <section class="grid"><section class="app-shell"><aside><strong>Fiora</strong><nav>Overview<br/>Components<br/>Assets</nav></aside><main><h1>Fiora</h1><p>Imported design system preview.</p><ul><li>Button <code>src/components/common/ActionButton.tsx</code></li><li>CanvasToolbar <code>src/components/common/CanvasToolbar.tsx</code></li><li>Card <code>src/components/common/CardSkeleton.tsx</code></li><li>Input <code>src/components/common/CheckboxInput.tsx</code></li><li>CustomScrollbar <code>src/components/common/CustomScrollbar.tsx</code></li><li>Divider <code>src/components/common/Divider.tsx</code></li><li>Table <code>src/components/common/EditableTitle.tsx</code></li><li>EmptyState <code>src/components/common/EmptyState.tsx</code></li><li>Dropdown <code>src/components/common/FilterDropdown.tsx</code></li><li>FullscreenLoader <code>src/components/common/FullscreenLoader.tsx</code></li><li>GlobalImageFallback <code>src/components/common/GlobalImageFallback.tsx</code></li><li>Menu <code>src/components/common/HelpMenu.tsx</code></li><li>IconButton <code>src/components/common/IconButton.tsx</code></li><li>InfiniteScroll <code>src/components/common/InfiniteScroll.tsx</code></li><li>KeyboardShortcuts <code>src/components/common/KeyboardShortcuts.tsx</code></li><li>LabeledNumberInput <code>src/components/common/LabeledNumberInput.tsx</code></li><li>LabeledTextInput <code>src/components/common/LabeledTextInput.tsx</code></li><li>LoaderIcon <code>src/components/common/LoaderIcon.tsx</code></li><li>OptionCard <code>src/components/common/OptionCard.tsx</code></li><li>Modal <code>src/components/common/OverlayModal.tsx</code></li><li>Pagination <code>src/components/common/Pagination.tsx</code></li><li>Tabs <code>src/components/common/PillTabs.tsx</code></li><li>Search <code>src/components/common/SearchBar.tsx</code></li><li>Slider <code>src/components/common/SliderField.tsx</code></li></ul></main></section></section>
+    </main>
+  </body>
+</html>

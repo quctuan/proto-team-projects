@@ -1,0 +1,160 @@
+# Import Evidence
+
+- Source root: `/Users/tuanvuong/.t3/projects/proto-dsgn-2/.tmp/github-design-system-imports/MakeIT-POD-fiora-fe-20261215T164347746Z`
+- Package: `fiora-fe`
+- Description: not declared
+- CSS variables: 595
+- Tailwind signals: none detected
+- Assets copied: 11
+- Fonts copied: 8
+- Representative snippets: 24
+
+## Representative Components
+
+- Button: `src/components/common/ActionButton.tsx`
+- CanvasToolbar: `src/components/common/CanvasToolbar.tsx`
+- Card: `src/components/common/CardSkeleton.tsx`
+- Input: `src/components/common/CheckboxInput.tsx`
+- CustomScrollbar: `src/components/common/CustomScrollbar.tsx`
+- Divider: `src/components/common/Divider.tsx`
+- Table: `src/components/common/EditableTitle.tsx`
+- EmptyState: `src/components/common/EmptyState.tsx`
+- Dropdown: `src/components/common/FilterDropdown.tsx`
+- FullscreenLoader: `src/components/common/FullscreenLoader.tsx`
+- GlobalImageFallback: `src/components/common/GlobalImageFallback.tsx`
+- Menu: `src/components/common/HelpMenu.tsx`
+- IconButton: `src/components/common/IconButton.tsx`
+- InfiniteScroll: `src/components/common/InfiniteScroll.tsx`
+- KeyboardShortcuts: `src/components/common/KeyboardShortcuts.tsx`
+- LabeledNumberInput: `src/components/common/LabeledNumberInput.tsx`
+- LabeledTextInput: `src/components/common/LabeledTextInput.tsx`
+- LoaderIcon: `src/components/common/LoaderIcon.tsx`
+- OptionCard: `src/components/common/OptionCard.tsx`
+- Modal: `src/components/common/OverlayModal.tsx`
+- Pagination: `src/components/common/Pagination.tsx`
+- Tabs: `src/components/common/PillTabs.tsx`
+- Search: `src/components/common/SearchBar.tsx`
+- Slider: `src/components/common/SliderField.tsx`
+
+## Token Evidence
+
+- `--color-green-50: #e8faf0` from `src/styles/tokens.css`
+- `--color-green-100: #d1f4e0` from `src/styles/tokens.css`
+- `--color-green-200: #a2e9c1` from `src/styles/tokens.css`
+- `--color-green-300: #74dfa2` from `src/styles/tokens.css`
+- `--color-green-400: #45d483` from `src/styles/tokens.css`
+- `--color-green-500: #17c964` from `src/styles/tokens.css`
+- `--color-green-600: #12a150` from `src/styles/tokens.css`
+- `--color-green-700: #0e793c` from `src/styles/tokens.css`
+- `--color-green-800: #095028` from `src/styles/tokens.css`
+- `--color-green-900: #052814` from `src/styles/tokens.css`
+- `--color-cyan-50: #f0fcff` from `src/styles/tokens.css`
+- `--color-cyan-100: #e6fafe` from `src/styles/tokens.css`
+- `--color-cyan-200: #d7f8fe` from `src/styles/tokens.css`
+- `--color-cyan-300: #c3f4fd` from `src/styles/tokens.css`
+- `--color-cyan-400: #a5eefd` from `src/styles/tokens.css`
+- `--color-cyan-500: #7ee7fc` from `src/styles/tokens.css`
+- `--color-cyan-600: #06b7db` from `src/styles/tokens.css`
+- `--color-cyan-700: #09aacd` from `src/styles/tokens.css`
+- `--color-cyan-800: #0e8aaa` from `src/styles/tokens.css`
+- `--color-cyan-900: #053b48` from `src/styles/tokens.css`
+- `--color-yellow-50: #fefce8` from `src/styles/tokens.css`
+- `--color-yellow-100: #fdedd3` from `src/styles/tokens.css`
+- `--color-yellow-200: #fbdba7` from `src/styles/tokens.css`
+- `--color-yellow-300: #f9c97c` from `src/styles/tokens.css`
+- `--color-yellow-400: #f7b750` from `src/styles/tokens.css`
+- `--color-yellow-500: #f5a524` from `src/styles/tokens.css`
+- `--color-yellow-600: #c4841d` from `src/styles/tokens.css`
+- `--color-yellow-700: #936316` from `src/styles/tokens.css`
+- `--color-yellow-800: #62420e` from `src/styles/tokens.css`
+- `--color-yellow-900: #312107` from `src/styles/tokens.css`
+- `--color-white-alpha-50: #ffffff0d` from `src/styles/tokens.css`
+- `--color-white-alpha-100: #ffffff1a` from `src/styles/tokens.css`
+- `--color-white-alpha-200: #ffffff33` from `src/styles/tokens.css`
+- `--color-white-alpha-300: #ffffff4d` from `src/styles/tokens.css`
+- `--color-white-alpha-400: #ffffff66` from `src/styles/tokens.css`
+- `--color-white-alpha-500: #ffffff80` from `src/styles/tokens.css`
+- `--color-white-alpha-600: #ffffff99` from `src/styles/tokens.css`
+- `--color-white-alpha-700: #ffffffb3` from `src/styles/tokens.css`
+- `--color-white-alpha-800: #ffffffcc` from `src/styles/tokens.css`
+- `--color-white-alpha-900: #ffffffe6` from `src/styles/tokens.css`
+- `--color-black-alpha-50: #0000000d` from `src/styles/tokens.css`
+- `--color-black-alpha-100: #0000001a` from `src/styles/tokens.css`
+- `--color-black-alpha-200: #00000033` from `src/styles/tokens.css`
+- `--color-black-alpha-300: #0000004d` from `src/styles/tokens.css`
+- `--color-black-alpha-400: #00000066` from `src/styles/tokens.css`
+- `--color-black-alpha-500: #00000080` from `src/styles/tokens.css`
+- `--color-black-alpha-600: #00000099` from `src/styles/tokens.css`
+- `--color-black-alpha-700: #000000b3` from `src/styles/tokens.css`
+- `--color-black-alpha-800: #000000cc` from `src/styles/tokens.css`
+- `--color-black-alpha-900: #000000e6` from `src/styles/tokens.css`
+- `--color-blue-50: #e6f1fe` from `src/styles/tokens.css`
+- `--color-blue-100: #cce3fd` from `src/styles/tokens.css`
+- `--color-blue-200: #99c7fb` from `src/styles/tokens.css`
+- `--color-blue-300: #66aaf9` from `src/styles/tokens.css`
+- `--color-blue-400: #338ef7` from `src/styles/tokens.css`
+- `--color-blue-500: #1188ff` from `src/styles/tokens.css`
+- `--color-blue-600: #005bc4` from `src/styles/tokens.css`
+- `--color-blue-700: #004493` from `src/styles/tokens.css`
+- `--color-blue-800: #002e62` from `src/styles/tokens.css`
+- `--color-blue-900: #001731` from `src/styles/tokens.css`
+- `--color-purple-50: #f2eafa` from `src/styles/tokens.css`
+- `--color-purple-100: #e4d4f4` from `src/styles/tokens.css`
+- `--color-purple-200: #c9a9e9` from `src/styles/tokens.css`
+- `--color-purple-300: #ae7ede` from `src/styles/tokens.css`
+- `--color-purple-400: #9353d3` from `src/styles/tokens.css`
+- `--color-purple-500: #7828c8` from `src/styles/tokens.css`
+- `--color-purple-600: #6020a0` from `src/styles/tokens.css`
+- `--color-purple-700: #481878` from `src/styles/tokens.css`
+- `--color-purple-800: #301050` from `src/styles/tokens.css`
+- `--color-purple-900: #180828` from `src/styles/tokens.css`
+- `--color-pink-50: #fef4fa` from `src/styles/tokens.css`
+- `--color-pink-100: #fdeaf4` from `src/styles/tokens.css`
+- `--color-pink-200: #fbd5ea` from `src/styles/tokens.css`
+- `--color-pink-300: #f7acd5` from `src/styles/tokens.css`
+- `--color-pink-400: #f382c0` from `src/styles/tokens.css`
+- `--color-pink-500: #eb2f96` from `src/styles/tokens.css`
+- `--color-pink-600: #d42a87` from `src/styles/tokens.css`
+- `--color-pink-700: #bc2678` from `src/styles/tokens.css`
+- `--color-pink-800: #661f52` from `src/styles/tokens.css`
+- `--color-pink-900: #331029` from `src/styles/tokens.css`
+- `--color-red-50: #fee7ef` from `src/styles/tokens.css`
+- `--color-red-100: #fdd0df` from `src/styles/tokens.css`
+- `--color-red-200: #faa0bf` from `src/styles/tokens.css`
+- `--color-red-300: #f871a0` from `src/styles/tokens.css`
+- `--color-red-400: #f54180` from `src/styles/tokens.css`
+- `--color-red-500: #f31260` from `src/styles/tokens.css`
+- `--color-red-600: #c20e4d` from `src/styles/tokens.css`
+- `--color-red-700: #920b3a` from `src/styles/tokens.css`
+- `--color-red-800: #610726` from `src/styles/tokens.css`
+- `--color-gray-white: #ffffff` from `src/styles/tokens.css`
+- `--color-red-900: #310413` from `src/styles/tokens.css`
+- `--color-gray-50: #f7f8f9` from `src/styles/tokens.css`
+- `--color-gray-100: #f4f4f5` from `src/styles/tokens.css`
+- `--color-gray-200: #e4e4e7` from `src/styles/tokens.css`
+- `--color-gray-300: #d4d4d8` from `src/styles/tokens.css`
+- `--color-gray-400: #a1a1aa` from `src/styles/tokens.css`
+- `--color-gray-500: #71717a` from `src/styles/tokens.css`
+- `--color-gray-600: #52525b` from `src/styles/tokens.css`
+- `--color-gray-700: #303032` from `src/styles/tokens.css`
+- `--color-gray-800: #1d1d1d` from `src/styles/tokens.css`
+- `--color-gray-900: #18181b` from `src/styles/tokens.css`
+- `--color-gray-black: #111111` from `src/styles/tokens.css`
+- `--base-neutral-white: #ffffff` from `src/styles/tokens.css`
+- `--base-neutral-50: #f7f8f9` from `src/styles/tokens.css`
+- `--base-neutral-100: #f4f4f5` from `src/styles/tokens.css`
+- `--base-neutral-200: #e4e4e7` from `src/styles/tokens.css`
+- `--base-neutral-300: #d4d4d8` from `src/styles/tokens.css`
+- `--base-neutral-400: #a1a1aa` from `src/styles/tokens.css`
+- `--base-neutral-500: #71717a` from `src/styles/tokens.css`
+- `--base-neutral-600: #52525b` from `src/styles/tokens.css`
+- `--base-neutral-700: #303032` from `src/styles/tokens.css`
+- `--base-neutral-800: #1d1d1d` from `src/styles/tokens.css`
+- `--base-neutral-900: #18181b` from `src/styles/tokens.css`
+- `--base-neutral-black: #111111` from `src/styles/tokens.css`
+- `--base-primary-50: #fef4fa` from `src/styles/tokens.css`
+- `--base-primary-100: #fdeaf4` from `src/styles/tokens.css`
+- `--base-primary-200: #fbd5ea` from `src/styles/tokens.css`
+- `--base-primary-300: #f7acd5` from `src/styles/tokens.css`
+- `--base-primary-400: #f382c0` from `src/styles/tokens.css`
+- `--base-primary-500: #eb2f96` from `src/styles/tokens.css`

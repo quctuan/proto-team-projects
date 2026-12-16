@@ -1,0 +1,1029 @@
+{
+  "generatedAt": "2026-12-15T16:43:47.746Z",
+  "sourceRoot": "/Users/tuanvuong/.t3/projects/proto-dsgn-2/.tmp/github-design-system-imports/MakeIT-POD-fiora-fe-20261215T164347746Z",
+  "totalFiles": 203,
+  "totalBytes": 16240041,
+  "byKind": {
+    "vector": 108,
+    "image": 52,
+    "font": 43
+  },
+  "note": "Metadata inventory of the source tree. Only files listed under assets/ and fonts/ in this package were copied into Proto; other paths exist only in the source repository.",
+  "assets": [
+    {
+      "path": "public/icons/circle-error.svg",
+      "size": 1143,
+      "kind": "vector"
+    },
+    {
+      "path": "public/icons/circle-success.svg",
+      "size": 1031,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-anchor-bottom.svg",
+      "size": 422,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-anchor-right.svg",
+      "size": 407,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-anchor.svg",
+      "size": 408,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-beam.svg",
+      "size": 501,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-cat.png",
+      "size": 1374615,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-grid-back.svg",
+      "size": 5544,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-grid-front.svg",
+      "size": 4949,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-handle.svg",
+      "size": 974,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-icon.svg",
+      "size": 2320,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-illustration.svg",
+      "size": 2859,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-orbit-grid.svg",
+      "size": 1424,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-preview.png",
+      "size": 1254478,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/change-camera-angle/camera-angle-sphere.svg",
+      "size": 701,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/checkbox-tick.svg",
+      "size": 1394,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/fallback.webp",
+      "size": 1074,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/ai-assistant.png",
+      "size": 9420,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/ai-thinking.png",
+      "size": 13061,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/create-flow/background.png",
+      "size": 1380845,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/create-flow/close.svg",
+      "size": 787,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/credits.svg",
+      "size": 2248,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/cutout.png",
+      "size": 1453563,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/create-flow/flow-canvas.png",
+      "size": 88034,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/create-flow/flow-cover-placeholder.svg",
+      "size": 977,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/generate-with-ai.svg",
+      "size": 2555,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/image.svg",
+      "size": 1636,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/library.svg",
+      "size": 1956,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/panel/check.svg",
+      "size": 588,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/panel/close.svg",
+      "size": 769,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/panel/divider.svg",
+      "size": 354,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/panel/flow-button-gradient.png",
+      "size": 7390,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/create-flow/panel/illus.svg",
+      "size": 626,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/panel/locate-fixed.svg",
+      "size": 1068,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/panel/locate.svg",
+      "size": 831,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/panel/step-complete.svg",
+      "size": 784,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/portrait.png",
+      "size": 1274554,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/create-flow/scissors.svg",
+      "size": 2024,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/create-flow/workflow.svg",
+      "size": 1250,
+      "kind": "vector"
+    },
+    {
+      "path": "public/images/flow/crop-reset.png",
+      "size": 1144,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/models/bytedance.png",
+      "size": 64911,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/models/google.png",
+      "size": 424555,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/models/openai.png",
+      "size": 68835,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/models/xai.png",
+      "size": 51654,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/node-background/crop-default.png",
+      "size": 11204,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/node-background/remove-background.png",
+      "size": 29832,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/node-background/upscale.png",
+      "size": 29832,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/onboarding/assests.png",
+      "size": 24705,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/onboarding/element-detector.png",
+      "size": 224258,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/onboarding/flows.png",
+      "size": 50456,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/onboarding/image.png",
+      "size": 54540,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/search-no-result.png",
+      "size": 7159,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-3d-render.png",
+      "size": 35668,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-anime.png",
+      "size": 45298,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-cartoon.png",
+      "size": 41744,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-cute.png",
+      "size": 47304,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-flat.png",
+      "size": 33938,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-kawaii.png",
+      "size": 41084,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-line-art.png",
+      "size": 19686,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-pastel-pop.png",
+      "size": 41701,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-pixel-art.png",
+      "size": 42727,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-sketch.png",
+      "size": 57080,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/flow/styles/style-watercolor.png",
+      "size": 45948,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/integration/authorize-bg.webp",
+      "size": 14128,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/login-bg.jpg",
+      "size": 104194,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/plan-free.png",
+      "size": 19061,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/plan-pro.png",
+      "size": 36521,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/project-thumbnail-placeholder.png",
+      "size": 34204,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/restyle/restyle-adapt-new-style.png",
+      "size": 365039,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/restyle/restyle-allow-more-changes.png",
+      "size": 369763,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/restyle/restyle-keep-original-details.png",
+      "size": 423090,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/template-thumbnail-placeholder.png",
+      "size": 33669,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/variations/variation-adapt-natural-pose.png",
+      "size": 61057,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/variations/variation-explore-new-poses.png",
+      "size": 52952,
+      "kind": "image"
+    },
+    {
+      "path": "public/images/variations/variation-keep-original-shape.png",
+      "size": 70021,
+      "kind": "image"
+    },
+    {
+      "path": "src/assets/icons/AI.svg",
+      "size": 1766,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/icons/arrow-child-menu-one.svg",
+      "size": 264,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/icons/arrow-child-menu.svg",
+      "size": 264,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/icons/flows-mode.svg",
+      "size": 1492,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/icons/github.svg",
+      "size": 719,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/icons/google.svg",
+      "size": 719,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/icons/right-panel-info.svg",
+      "size": 1151,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-1.svg",
+      "size": 685,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-10.svg",
+      "size": 478,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-11.svg",
+      "size": 642,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-12.svg",
+      "size": 599,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-13.svg",
+      "size": 604,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-14.svg",
+      "size": 675,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-15.svg",
+      "size": 677,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-16.svg",
+      "size": 605,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-17.svg",
+      "size": 609,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-18.svg",
+      "size": 591,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-2.svg",
+      "size": 863,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-3.svg",
+      "size": 859,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-4.svg",
+      "size": 1385,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-5.svg",
+      "size": 1616,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-6.svg",
+      "size": 1617,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-7.svg",
+      "size": 1616,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-8.svg",
+      "size": 599,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group-9.svg",
+      "size": 558,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/group.svg",
+      "size": 4499,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/vector-1.svg",
+      "size": 423,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/vector-2.svg",
+      "size": 289,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/vector-3.svg",
+      "size": 284,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/vector-4.svg",
+      "size": 284,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/vector-5.svg",
+      "size": 658,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/vector-6.svg",
+      "size": 984,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/billing-empty/vector.svg",
+      "size": 409,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/detect-cursor.svg",
+      "size": 3738,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/detect-library.svg",
+      "size": 33625,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/empty-assets.svg",
+      "size": 33568,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/empty-network.svg",
+      "size": 35858,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/facecutout-model-icon.png",
+      "size": 157,
+      "kind": "image"
+    },
+    {
+      "path": "src/assets/images/flows/flow-run/loading-spinner.svg",
+      "size": 1199,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/flows/flow-run/preview-eye.svg",
+      "size": 2694,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/flows/logo-fiora-mark.svg",
+      "size": 938,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/flows/logo-makeit-mark.svg",
+      "size": 1369,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/integration/assets-to-products.webp",
+      "size": 41684,
+      "kind": "image"
+    },
+    {
+      "path": "src/assets/images/integration/authorize-bg.webp",
+      "size": 14128,
+      "kind": "image"
+    },
+    {
+      "path": "src/assets/images/integration/diagram-flow-horizontal.svg",
+      "size": 1395,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/integration/find-winners.webp",
+      "size": 47874,
+      "kind": "image"
+    },
+    {
+      "path": "src/assets/images/integration/fiora-logo.svg",
+      "size": 2673,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/integration/flows-to-personalization.webp",
+      "size": 23898,
+      "kind": "image"
+    },
+    {
+      "path": "src/assets/images/integration/makeit-logo.svg",
+      "size": 3525,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/integration/makeit-mark.svg",
+      "size": 1214,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/integration/shopify.svg",
+      "size": 2546,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/integration/signin-bg.webp",
+      "size": 18824,
+      "kind": "image"
+    },
+    {
+      "path": "src/assets/images/logo-mini.svg",
+      "size": 2885,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/logo.svg",
+      "size": 10615,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-collection-back.svg",
+      "size": 999,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-collection-front.svg",
+      "size": 2672,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-1.svg",
+      "size": 670,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-10.svg",
+      "size": 659,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-11.svg",
+      "size": 665,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-12.svg",
+      "size": 1694,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-13.svg",
+      "size": 1687,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-14.svg",
+      "size": 1681,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-15.svg",
+      "size": 678,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-16.svg",
+      "size": 617,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-17.svg",
+      "size": 565,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-18.svg",
+      "size": 623,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-19.svg",
+      "size": 684,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-2.svg",
+      "size": 787,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-20.svg",
+      "size": 551,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-21.svg",
+      "size": 482,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-22.svg",
+      "size": 679,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-5.svg",
+      "size": 2671,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-6.svg",
+      "size": 2688,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-7.svg",
+      "size": 2246,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-8.svg",
+      "size": 654,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group-9.svg",
+      "size": 688,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/group.svg",
+      "size": 4625,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/vector-1.svg",
+      "size": 194,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/vector-2.svg",
+      "size": 194,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-empty-folder/vector.svg",
+      "size": 515,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-folder-back.svg",
+      "size": 2531,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-folder-front.svg",
+      "size": 1465,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/makeit-logo-mini.svg",
+      "size": 1245,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/union-logo.svg",
+      "size": 2888,
+      "kind": "vector"
+    },
+    {
+      "path": "src/assets/images/upload-image.svg",
+      "size": 19844,
+      "kind": "vector"
+    },
+    {
+      "path": "src/fonts/Agbalumo-Regular.woff2",
+      "size": 55660,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/DMMono-Light.ttf",
+      "size": 48832,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/DMMono-Medium.ttf",
+      "size": 49444,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/DMMono-Medium.woff2",
+      "size": 21132,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/DMMono-Regular.ttf",
+      "size": 48852,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/DMMono-Regular.woff2",
+      "size": 8780,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Inter_18pt-Black.ttf",
+      "size": 344820,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Inter_18pt-Bold.ttf",
+      "size": 344152,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Inter_18pt-ExtraBold.ttf",
+      "size": 345008,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Inter_18pt-Medium.ttf",
+      "size": 343200,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Inter_18pt-Regular.ttf",
+      "size": 342680,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Inter_18pt-SemiBold.ttf",
+      "size": 343828,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Inter_18pt-Thin.ttf",
+      "size": 343088,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Inter-Variable.ttf",
+      "size": 874708,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Inter-Variable.woff2",
+      "size": 352240,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Compressed.ttf",
+      "size": 103856,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Compressed.woff2",
+      "size": 36492,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-CompressedSlant.ttf",
+      "size": 109068,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-CompressedSlant.woff2",
+      "size": 32688,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Condensed.ttf",
+      "size": 105328,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Condensed.woff2",
+      "size": 37212,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-CondensedSlant.ttf",
+      "size": 111812,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-CondensedSlant.woff2",
+      "size": 32928,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Expanded.ttf",
+      "size": 108692,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Expanded.woff2",
+      "size": 37016,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-ExpandedSlant.ttf",
+      "size": 114460,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-ExpandedSlant.woff2",
+      "size": 32952,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-ExtraWide.ttf",
+      "size": 108432,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-ExtraWide.woff2",
+      "size": 37636,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-ExtraWideSlant.ttf",
+      "size": 113160,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-ExtraWideSlant.woff2",
+      "size": 33516,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Narrow.ttf",
+      "size": 105928,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Narrow.woff2",
+      "size": 37264,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-NarrowSlant.ttf",
+      "size": 111836,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-NarrowSlant.woff2",
+      "size": 33036,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Normal.ttf",
+      "size": 106348,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Normal.woff2",
+      "size": 36468,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-NormalSlant.ttf",
+      "size": 111932,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-NormalSlant.woff2",
+      "size": 32560,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Wide.ttf",
+      "size": 107500,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-Wide.woff2",
+      "size": 37780,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-WideSlant.ttf",
+      "size": 113156,
+      "kind": "font"
+    },
+    {
+      "path": "src/fonts/Kurlbit-WideSlant.woff2",
+      "size": 33304,
+      "kind": "font"
+    }
+  ]
+}

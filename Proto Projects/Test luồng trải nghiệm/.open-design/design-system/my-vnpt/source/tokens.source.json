@@ -1,0 +1,2217 @@
+{
+  "schemaVersion": 1,
+  "strategy": [
+    "css-vars"
+  ],
+  "tokenCount": 420,
+  "confidence": {
+    "color": "high",
+    "type": "medium",
+    "spacing": "low"
+  },
+  "tokens": [
+    {
+      "name": "--content-neutral-strong",
+      "value": "#34404B",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-neutral-medium",
+      "value": "#717981",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-neutral-light",
+      "value": "#9AA0A5",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-neutral-white",
+      "value": "#FFFFFF",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-neutral-disabled",
+      "value": "#9AA0A5",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-neutral-placeholder",
+      "value": "#C2C6C9",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-brand-default",
+      "value": "#3079FF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--content-brand-high-contrast",
+      "value": "#183D80",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--content-danger-default",
+      "value": "#FF5040",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-danger-high-contrast",
+      "value": "#80180F",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-warning-default",
+      "value": "#FFBE40",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-warning-high-contrast",
+      "value": "#936811",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-success-default",
+      "value": "#33CC80",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-success-high-contrast",
+      "value": "#0F7A45",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-blue-purple-default",
+      "value": "#759AFF",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-blue-purple-strong",
+      "value": "#161D50",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-blue-purple-medium",
+      "value": "#263489",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-blue-purple-light",
+      "value": "#2A3CD8",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-purple-default",
+      "value": "#9673FF",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-purple-strong",
+      "value": "#2A0077",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-purple-medium",
+      "value": "#4603AF",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-purple-light",
+      "value": "#5401D6",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-pink-neon-default",
+      "value": "#FE74F4",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-pink-neon-strong",
+      "value": "#510145",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-pink-neon-medium",
+      "value": "#79166A",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--content-support-pink-neon-light",
+      "value": "#941484",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--border-neutral-strong",
+      "value": "#9AA0A5",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-neutral-medium",
+      "value": "#E0E0E0",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-neutral-light",
+      "value": "#EDEDED",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-neutral-white",
+      "value": "#FFFFFF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-brand-default",
+      "value": "#3079FF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-brand-light",
+      "value": "#ACC9FF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-danger-default",
+      "value": "#FF5040",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-danger-light",
+      "value": "#FFB6AF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-warning-default",
+      "value": "#FFBE40",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-warning-light",
+      "value": "#FFE4AF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-success-default",
+      "value": "#33CC80",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--border-success-light",
+      "value": "#A8F0CC",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "border"
+    },
+    {
+      "name": "--bg-neutral-contrast",
+      "value": "#34404B",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-neutral-strong",
+      "value": "#E0E0E0",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-neutral-medium",
+      "value": "#EDEDED",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-neutral-light",
+      "value": "#F4F4F4",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-neutral-white",
+      "value": "#FFFFFF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-neutral-disabled",
+      "value": "#E0E0E0",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-brand-strong",
+      "value": "#3079FF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-brand-medium",
+      "value": "#EAF1FF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-brand-light",
+      "value": "#F5F8FF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-danger-strong",
+      "value": "#FF5040",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-danger-medium",
+      "value": "#FFDAD7",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-danger-light",
+      "value": "#FEF3F2",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-warning-strong",
+      "value": "#FFBE40",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-warning-medium",
+      "value": "#FFF2D7",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-warning-light",
+      "value": "#FFF8EB",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-success-strong",
+      "value": "#33CC80",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-success-medium",
+      "value": "#D5FCE9",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-success-light",
+      "value": "#ECFDF5",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-blue-purple-default",
+      "value": "#759AFF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-blue-purple-strong",
+      "value": "#161D50",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-blue-purple-medium",
+      "value": "#263489",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-blue-purple-light",
+      "value": "#2A3CD8",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-purple-default",
+      "value": "#9673FF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-purple-strong",
+      "value": "#2A0077",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-purple-medium",
+      "value": "#4603AF",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-purple-light",
+      "value": "#5401D6",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-pink-neon-default",
+      "value": "#FE74F4",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-pink-neon-strong",
+      "value": "#510145",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-pink-neon-medium",
+      "value": "#79166A",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--bg-support-pink-neon-light",
+      "value": "#941484",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--transparent-white-white-10",
+      "value": "#ffffff1a",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-white-white-20",
+      "value": "#ffffff33",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-white-white-30",
+      "value": "#ffffff4d",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-white-white-40",
+      "value": "#ffffff66",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-white-white-50",
+      "value": "#ffffff80",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-white-white-60",
+      "value": "#ffffff99",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-white-white-70",
+      "value": "#ffffffb2",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-white-white-80",
+      "value": "#ffffffcc",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-white-bg-white-90",
+      "value": "#ffffffe5",
+      "source": "docsite/source/inventory.json (1. Color modes)",
+      "normalizedRole": "background"
+    },
+    {
+      "name": "--transparent-black-black-10",
+      "value": "#0000001a",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-black-black-20",
+      "value": "#00000033",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-black-black-30",
+      "value": "#0000004d",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-black-black-40",
+      "value": "#00000066",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-black-black-50",
+      "value": "#00000080",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-black-black-60",
+      "value": "#00000099",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-black-black-70",
+      "value": "#000000b2",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-black-black-80",
+      "value": "#000000cc",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--transparent-black-black-90",
+      "value": "#000000e5",
+      "source": "docsite/source/inventory.json (1. Color modes)"
+    },
+    {
+      "name": "--radius-none",
+      "value": "0",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-2x",
+      "value": "2px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-4x",
+      "value": "4px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-6x",
+      "value": "6px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-8x",
+      "value": "8px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-10x",
+      "value": "10px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-12x",
+      "value": "12px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-16x",
+      "value": "16px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-20x",
+      "value": "20px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-24x",
+      "value": "24px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-32x",
+      "value": "32px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--radius-full",
+      "value": "999px",
+      "source": "docsite/source/inventory.json (2. Radius)",
+      "normalizedRole": "radius"
+    },
+    {
+      "name": "--spacing-none",
+      "value": "0",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-2x",
+      "value": "2px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-4x",
+      "value": "4px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-6x",
+      "value": "6px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-8x",
+      "value": "8px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-12x",
+      "value": "12px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-16x",
+      "value": "16px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-20x",
+      "value": "20px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-24x",
+      "value": "24px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-32x",
+      "value": "32px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-40x",
+      "value": "40px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-48x",
+      "value": "48px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-64x",
+      "value": "64px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-80x",
+      "value": "80px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-96x",
+      "value": "96px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-128x",
+      "value": "128px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--spacing-160x",
+      "value": "160px",
+      "source": "docsite/source/inventory.json (3. Spacing)"
+    },
+    {
+      "name": "--font-family-ios",
+      "value": "SF Pro Display",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-family-android",
+      "value": "Inter Tight",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-weight-regular",
+      "value": "Regular",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-weight-medium",
+      "value": "Medium",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-weight-bold",
+      "value": "Bold",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-xxs",
+      "value": "10px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-xs",
+      "value": "12px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-sm",
+      "value": "14px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-md",
+      "value": "16px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-lg",
+      "value": "18px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-xl",
+      "value": "20px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-2xl",
+      "value": "24px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-3xl",
+      "value": "28px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-4xl",
+      "value": "32px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-5xl",
+      "value": "36px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-size-6xl",
+      "value": "40px",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-xs",
+      "value": "16",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-sm",
+      "value": "20",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-md",
+      "value": "24",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-lg",
+      "value": "26",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-xl",
+      "value": "30",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-2xl",
+      "value": "32",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-3xl",
+      "value": "36",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-4xl",
+      "value": "40",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-5xl",
+      "value": "44",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--font-line-height-6xl",
+      "value": "52",
+      "source": "docsite/source/inventory.json (4. Typography)",
+      "normalizedRole": "font"
+    },
+    {
+      "name": "--base-white",
+      "value": "#FFFFFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--base-black",
+      "value": "#000000",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--white-alpha-1",
+      "value": "#ffffff1a",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--white-alpha-2",
+      "value": "#ffffff33",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--white-alpha-3",
+      "value": "#ffffff4d",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--white-alpha-4",
+      "value": "#ffffff66",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--white-alpha-5",
+      "value": "#ffffff80",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--white-alpha-6",
+      "value": "#ffffff99",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--white-alpha-7",
+      "value": "#ffffffb2",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--white-alpha-8",
+      "value": "#ffffffcc",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--white-alpha-9",
+      "value": "#ffffffe5",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--black-alpha-1",
+      "value": "#0000001a",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--black-alpha-2",
+      "value": "#00000033",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--black-alpha-3",
+      "value": "#0000004d",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--black-alpha-4",
+      "value": "#00000066",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--black-alpha-5",
+      "value": "#00000080",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--black-alpha-6",
+      "value": "#00000099",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--black-alpha-7",
+      "value": "#000000b2",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--black-alpha-8",
+      "value": "#000000cc",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--black-alpha-9",
+      "value": "#000000e5",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-1",
+      "value": "#F4F4F4",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-2",
+      "value": "#EDEDED",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-3",
+      "value": "#E0E0E0",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-4",
+      "value": "#D6D9DB",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-5",
+      "value": "#C2C6C9",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-6",
+      "value": "#9AA0A5",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-7",
+      "value": "#858C93",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-8",
+      "value": "#717981",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-9",
+      "value": "#5D666F",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-gray-10",
+      "value": "#34404B",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-brand-1",
+      "value": "#F5F8FF",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-brand-2",
+      "value": "#EAF1FF",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-brand-3",
+      "value": "#ACC9FF",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-brand-4",
+      "value": "#83AFFF",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-brand-5",
+      "value": "#4788FF",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-brand-6",
+      "value": "#3079FF",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-brand-7",
+      "value": "#2661CC",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-brand-8",
+      "value": "#2255B3",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-brand-9",
+      "value": "#183D80",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-brand-10",
+      "value": "#133066",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--light-green-1",
+      "value": "#ECFDF5",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-green-2",
+      "value": "#D5FCE9",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-green-3",
+      "value": "#A8F0CC",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-green-4",
+      "value": "#81F1B9",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-green-5",
+      "value": "#60E4A2",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-green-6",
+      "value": "#33CC80",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-green-7",
+      "value": "#23B56C",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-green-8",
+      "value": "#189758",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-green-9",
+      "value": "#0F7A45",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-green-10",
+      "value": "#096537",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-1",
+      "value": "#FFF8EB",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-2",
+      "value": "#FFF2D7",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-3",
+      "value": "#FFE4AF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-4",
+      "value": "#FFD787",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-5",
+      "value": "#FFCD69",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-6",
+      "value": "#FFBE40",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-7",
+      "value": "#DB9F28",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-8",
+      "value": "#B7831C",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-9",
+      "value": "#936811",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-yellow-10",
+      "value": "#7A550A",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-1",
+      "value": "#FEF3F2",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-2",
+      "value": "#FFDAD7",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-3",
+      "value": "#FFB6AF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-4",
+      "value": "#FF9187",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-5",
+      "value": "#FF7669",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-6",
+      "value": "#FF5040",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-7",
+      "value": "#DB3728",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-8",
+      "value": "#B7291C",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-9",
+      "value": "#80180F",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-red-10",
+      "value": "#4B0C06",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-1",
+      "value": "#EEF7FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-2",
+      "value": "#DAECFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-3",
+      "value": "#BDDEFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-4",
+      "value": "#90CAFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-5",
+      "value": "#5CACFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-6",
+      "value": "#358AFC",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-7",
+      "value": "#1F6AF1",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-8",
+      "value": "#1754DE",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-9",
+      "value": "#1A3D8E",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-sky-10",
+      "value": "#152756",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-1",
+      "value": "#F0FAFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-2",
+      "value": "#DCF3FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-3",
+      "value": "#B9E8FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-4",
+      "value": "#95DCFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-5",
+      "value": "#72D1FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-6",
+      "value": "#4FC5FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-7",
+      "value": "#3F9ECC",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-8",
+      "value": "#2F7699",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-9",
+      "value": "#204F66",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-cyan-10",
+      "value": "#102733",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-1",
+      "value": "#FEF3EE",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-2",
+      "value": "#FEE3D6",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-3",
+      "value": "#FBC4AD",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-4",
+      "value": "#F89B79",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-5",
+      "value": "#F56F4C",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-6",
+      "value": "#F1411E",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-7",
+      "value": "#E22814",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-8",
+      "value": "#BC1A12",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-9",
+      "value": "#951817",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-sunset-10",
+      "value": "#41090A",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-1",
+      "value": "#FAF5F1",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-2",
+      "value": "#F4E9E0",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-3",
+      "value": "#E8D1C0",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-4",
+      "value": "#D9B298",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-5",
+      "value": "#C98D6E",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-6",
+      "value": "#BD7252",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-7",
+      "value": "#B05F46",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-8",
+      "value": "#924B3C",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-9",
+      "value": "#763F36",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-warm-10",
+      "value": "#331A17",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-1",
+      "value": "#ECF4FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-2",
+      "value": "#DDEBFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-3",
+      "value": "#C2D9FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-4",
+      "value": "#9CBFFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-5",
+      "value": "#759AFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-6",
+      "value": "#5577FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-7",
+      "value": "#2C44F4",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-8",
+      "value": "#2A3CD8",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-9",
+      "value": "#263489",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-blue-purple-10",
+      "value": "#161D50",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-1",
+      "value": "#F2F0FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-2",
+      "value": "#E9E4FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-3",
+      "value": "#E9E4FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-4",
+      "value": "#B8A6FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-5",
+      "value": "#9673FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-6",
+      "value": "#763BFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-7",
+      "value": "#6E12FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-8",
+      "value": "#5401D6",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-9",
+      "value": "#4603AF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-purple-10",
+      "value": "#2A0077",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-1",
+      "value": "#FFF4FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-2",
+      "value": "#FFE7FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-3",
+      "value": "#FFCEFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-4",
+      "value": "#FFA8FA",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-5",
+      "value": "#FE74F4",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-6",
+      "value": "#F753EB",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-7",
+      "value": "#DA1FC9",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-8",
+      "value": "#941484",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-9",
+      "value": "#79166A",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--light-pink-neon-10",
+      "value": "#510145",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-1",
+      "value": "#111111",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-2",
+      "value": "#212121",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-3",
+      "value": "#212121",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-4",
+      "value": "#292929",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-5",
+      "value": "#383838",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-6",
+      "value": "#464646",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-7",
+      "value": "#676767",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-8",
+      "value": "#959595",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-9",
+      "value": "#D1D1D1",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-gray-10",
+      "value": "#FAFAFA",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-brand-1",
+      "value": "#0B111C",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-brand-2",
+      "value": "#142647",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-brand-3",
+      "value": "#132F62",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-brand-4",
+      "value": "#1C3B75",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-brand-5",
+      "value": "#274986",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-brand-6",
+      "value": "#33589D",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-brand-7",
+      "value": "#4788FF",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-brand-8",
+      "value": "#3B7BF1",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-brand-9",
+      "value": "#85B4FF",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-brand-10",
+      "value": "#CFE2FF",
+      "source": "docsite/source/inventory.json (_Global Colors)",
+      "normalizedRole": "accent"
+    },
+    {
+      "name": "--dark-green-1",
+      "value": "#0F1211",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-green-2",
+      "value": "#12211A",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-green-3",
+      "value": "#1A3729",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-green-4",
+      "value": "#1F5C3D",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-green-5",
+      "value": "#00A352",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-green-6",
+      "value": "#00CC66",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-green-7",
+      "value": "#3FAB75",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-green-8",
+      "value": "#60E4A2",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-green-9",
+      "value": "#A6F8B1",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-green-10",
+      "value": "#D1FFD8",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-1",
+      "value": "#13110E",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-2",
+      "value": "#2D1F01",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-3",
+      "value": "#3D2A00",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-4",
+      "value": "#533B00",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-5",
+      "value": "#5B4200",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-6",
+      "value": "#634700",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-7",
+      "value": "#EEB531",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-8",
+      "value": "#F1C255",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-9",
+      "value": "#F5CB71",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-yellow-10",
+      "value": "#F7EACE",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-1",
+      "value": "#170F0D",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-2",
+      "value": "#201311",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-3",
+      "value": "#3D120D",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-4",
+      "value": "#66100A",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-5",
+      "value": "#771F17",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-6",
+      "value": "#902F25",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-7",
+      "value": "#F14133",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-8",
+      "value": "#F4685D",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-9",
+      "value": "#FF907F",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-red-10",
+      "value": "#FFD1C8",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-1",
+      "value": "#0F1213",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-2",
+      "value": "#102429",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-3",
+      "value": "#0F323A",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-4",
+      "value": "#043D49",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-5",
+      "value": "#004554",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-6",
+      "value": "#004D5D",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-7",
+      "value": "#4DCFEF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-8",
+      "value": "#72E1FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-9",
+      "value": "#BFF0FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-cyan-10",
+      "value": "#EBFAFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-1",
+      "value": "#16100F",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-2",
+      "value": "#341A13",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-3",
+      "value": "#4B2117",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-4",
+      "value": "#5F2516",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-5",
+      "value": "#73240F",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-6",
+      "value": "#871E00",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-7",
+      "value": "#E5532E",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-8",
+      "value": "#FB6743",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-9",
+      "value": "#FFD4CA",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-sunset-10",
+      "value": "#FFEBE6",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-1",
+      "value": "#1D1715",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-2",
+      "value": "#2C1F1A",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-3",
+      "value": "#462E23",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-4",
+      "value": "#56382C",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-5",
+      "value": "#6B4637",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-6",
+      "value": "#8A5A46",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-7",
+      "value": "#BD7252",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-8",
+      "value": "#AF6646",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-9",
+      "value": "#ECAB8F",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-warm-10",
+      "value": "#FADBCF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-1",
+      "value": "#0B1020",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-2",
+      "value": "#0F162A",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-3",
+      "value": "#132154",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-4",
+      "value": "#182971",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-5",
+      "value": "#273E98",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-6",
+      "value": "#3856CC",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-7",
+      "value": "#2C44F4",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-8",
+      "value": "#91B2FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-9",
+      "value": "#D1E1FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-blue-purple-10",
+      "value": "#EBF2FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-1",
+      "value": "#100E21",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-2",
+      "value": "#17132D",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-3",
+      "value": "#261856",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-4",
+      "value": "#3C1E88",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-5",
+      "value": "#462A98",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-6",
+      "value": "#6743D7",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-7",
+      "value": "#6E12FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-8",
+      "value": "#B2A7FF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-9",
+      "value": "#D2CCFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-purple-10",
+      "value": "#F3EBFF",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-1",
+      "value": "#191016",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-2",
+      "value": "#32192A",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-3",
+      "value": "#542646",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-4",
+      "value": "#70296C",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-5",
+      "value": "#9F2D97",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-6",
+      "value": "#D138C7",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-7",
+      "value": "#F753EB",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-8",
+      "value": "#FF99F8",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-9",
+      "value": "#FFD4FC",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--dark-pink-neon-10",
+      "value": "#FFEEFE",
+      "source": "docsite/source/inventory.json (_Global Colors)"
+    },
+    {
+      "name": "--0x",
+      "value": "0",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--2x",
+      "value": "2px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--4x",
+      "value": "4px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--6x",
+      "value": "6px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--8x",
+      "value": "8px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--10x",
+      "value": "10px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--12x",
+      "value": "12px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--14x",
+      "value": "14px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--16x",
+      "value": "16px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--18x",
+      "value": "18px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--20x",
+      "value": "20px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--24x",
+      "value": "24px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--26x",
+      "value": "26px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--28x",
+      "value": "28px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--30x",
+      "value": "30px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--32x",
+      "value": "32px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--36x",
+      "value": "36px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--40x",
+      "value": "40px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--44x",
+      "value": "44px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--48x",
+      "value": "48px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--52x",
+      "value": "52px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--56x",
+      "value": "56px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--60x",
+      "value": "60px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--64x",
+      "value": "64px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--80x",
+      "value": "80px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--96x",
+      "value": "96px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--128x",
+      "value": "128px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--160x",
+      "value": "160px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    },
+    {
+      "name": "--999x",
+      "value": "999px",
+      "source": "docsite/source/inventory.json (_Global Dimension)"
+    }
+  ]
+}

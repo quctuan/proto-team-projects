@@ -1,0 +1,137 @@
+# Import Evidence
+
+- Source root: `/Users/tuanvuong/.t3/projects/proto-dsgn-2/.tmp/github-design-system-imports/quctuan-design-system-docsite-20261215T180639324Z`
+- Package: not declared
+- Description: not declared
+- CSS variables: 420
+- Tailwind signals: none detected
+- Assets copied: 0
+- Fonts copied: 3
+- Representative snippets: 0
+
+## Representative Components
+
+- None detected.
+
+## Token Evidence
+
+- `--content-neutral-strong: #34404B` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-neutral-medium: #717981` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-neutral-light: #9AA0A5` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-neutral-white: #FFFFFF` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-neutral-disabled: #9AA0A5` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-neutral-placeholder: #C2C6C9` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-brand-default: #3079FF` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-brand-high-contrast: #183D80` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-danger-default: #FF5040` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-danger-high-contrast: #80180F` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-warning-default: #FFBE40` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-warning-high-contrast: #936811` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-success-default: #33CC80` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-success-high-contrast: #0F7A45` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-blue-purple-default: #759AFF` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-blue-purple-strong: #161D50` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-blue-purple-medium: #263489` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-blue-purple-light: #2A3CD8` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-purple-default: #9673FF` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-purple-strong: #2A0077` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-purple-medium: #4603AF` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-purple-light: #5401D6` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-pink-neon-default: #FE74F4` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-pink-neon-strong: #510145` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-pink-neon-medium: #79166A` from `docsite/source/inventory.json (1. Color modes)`
+- `--content-support-pink-neon-light: #941484` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-neutral-strong: #9AA0A5` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-neutral-medium: #E0E0E0` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-neutral-light: #EDEDED` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-neutral-white: #FFFFFF` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-brand-default: #3079FF` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-brand-light: #ACC9FF` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-danger-default: #FF5040` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-danger-light: #FFB6AF` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-warning-default: #FFBE40` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-warning-light: #FFE4AF` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-success-default: #33CC80` from `docsite/source/inventory.json (1. Color modes)`
+- `--border-success-light: #A8F0CC` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-neutral-contrast: #34404B` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-neutral-strong: #E0E0E0` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-neutral-medium: #EDEDED` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-neutral-light: #F4F4F4` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-neutral-white: #FFFFFF` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-neutral-disabled: #E0E0E0` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-brand-strong: #3079FF` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-brand-medium: #EAF1FF` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-brand-light: #F5F8FF` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-danger-strong: #FF5040` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-danger-medium: #FFDAD7` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-danger-light: #FEF3F2` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-warning-strong: #FFBE40` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-warning-medium: #FFF2D7` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-warning-light: #FFF8EB` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-success-strong: #33CC80` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-success-medium: #D5FCE9` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-success-light: #ECFDF5` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-blue-purple-default: #759AFF` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-blue-purple-strong: #161D50` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-blue-purple-medium: #263489` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-blue-purple-light: #2A3CD8` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-purple-default: #9673FF` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-purple-strong: #2A0077` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-purple-medium: #4603AF` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-purple-light: #5401D6` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-pink-neon-default: #FE74F4` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-pink-neon-strong: #510145` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-pink-neon-medium: #79166A` from `docsite/source/inventory.json (1. Color modes)`
+- `--bg-support-pink-neon-light: #941484` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-white-white-10: #ffffff1a` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-white-white-20: #ffffff33` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-white-white-30: #ffffff4d` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-white-white-40: #ffffff66` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-white-white-50: #ffffff80` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-white-white-60: #ffffff99` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-white-white-70: #ffffffb2` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-white-white-80: #ffffffcc` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-white-bg-white-90: #ffffffe5` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-black-black-10: #0000001a` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-black-black-20: #00000033` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-black-black-30: #0000004d` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-black-black-40: #00000066` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-black-black-50: #00000080` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-black-black-60: #00000099` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-black-black-70: #000000b2` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-black-black-80: #000000cc` from `docsite/source/inventory.json (1. Color modes)`
+- `--transparent-black-black-90: #000000e5` from `docsite/source/inventory.json (1. Color modes)`
+- `--radius-none: 0` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-2x: 2px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-4x: 4px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-6x: 6px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-8x: 8px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-10x: 10px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-12x: 12px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-16x: 16px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-20x: 20px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-24x: 24px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-32x: 32px` from `docsite/source/inventory.json (2. Radius)`
+- `--radius-full: 999px` from `docsite/source/inventory.json (2. Radius)`
+- `--spacing-none: 0` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-2x: 2px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-4x: 4px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-6x: 6px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-8x: 8px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-12x: 12px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-16x: 16px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-20x: 20px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-24x: 24px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-32x: 32px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-40x: 40px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-48x: 48px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-64x: 64px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-80x: 80px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-96x: 96px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-128x: 128px` from `docsite/source/inventory.json (3. Spacing)`
+- `--spacing-160x: 160px` from `docsite/source/inventory.json (3. Spacing)`
+- `--font-family-ios: SF Pro Display` from `docsite/source/inventory.json (4. Typography)`
+- `--font-family-android: Inter Tight` from `docsite/source/inventory.json (4. Typography)`
+- `--font-weight-regular: Regular` from `docsite/source/inventory.json (4. Typography)`
+- `--font-weight-medium: Medium` from `docsite/source/inventory.json (4. Typography)`
+- `--font-weight-bold: Bold` from `docsite/source/inventory.json (4. Typography)`
